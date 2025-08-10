@@ -1,0 +1,1172 @@
+
+                   J E S 2  J O B  L O G  --  S Y S T E M  2 9 6 4  --  N O D E  S V S C J E S 2        
+
+ 
+22.19.45 JOB01601 ---- SATURDAY,  07 MAY 2022 ----
+22.19.45 JOB01601  IRR010I  USERID KC03D5D  IS ASSIGNED TO THIS JOB.
+22.19.45 JOB01601  ICH70001I KC03D5D  LAST ACCESS AT 22:19:04 ON SATURDAY, MAY 7, 2022
+22.19.45 JOB01601  $HASP373 KC03D5DA STARTED - INIT 1    - CLASS A        - SYS 2964
+22.19.45 JOB01601  -                                      -----TIMINGS (MINS.)------                          -----PAGING COUNTS----
+22.19.45 JOB01601  -STEPNAME PROCSTEP    RC   EXCP   CONN       TCB       SRB  CLOCK          SERV  WORKLOAD  PAGE  SWAP   VIO SWAPS
+22.19.45 JOB01601  -JSTEP01              00     62      5       .00       .00     .0            12  BATCH        0     0     0     0
+22.19.45 JOB01601  -KC03D5DA ENDED.  NAME-B. Phelps            TOTAL TCB CPU TIME=      .00 TOTAL ELAPSED TIME=    .0
+22.19.45 JOB01601  $HASP395 KC03D5DA ENDED - RC=0000
+
+------ JES2 JOB STATISTICS ------
+
+
+  07 MAY 2022 JOB EXECUTION DATE
+
+
+          740 CARDS READ
+
+
+          986 SYSOUT PRINT RECORDS
+
+
+            0 SYSOUT PUNCH RECORDS
+
+
+           91 SYSOUT SPOOL KBYTES
+
+
+         0.00 MINUTES EXECUTION TIME
+!! END OF JES SPOOL FILE !!
+       1 //KC03D5DA JOB ,'B. Phelps',MSGCLASS=H                                  JOB01601
+       2 //JSTEP01  EXEC PGM=ASSIST                                                      
+       3 //STEPLIB  DD DSN=KC00NIU.ASSIST.LOADLIB,DISP=SHR                               
+       4 //SYSPRINT DD SYSOUT=*                                                          
+       5 //SYSIN    DD *                                                                 
+         //*                                                                             
+         //* THE FOLLOWING IS THE INPUT DATA SET                                         
+         //*                                                                             
+       6 //FT05F001 DD DSN=KC02322.CSCI360.DATASP22(DATA10),DISP=SHR                     
+         //*                                                                             
+         //* THE FOLLOWING IS THE OUTPUT DATA SET                                        
+         //*                                                                             
+       7 //FT06F001 DD SYSOUT=*                                                          
+         //*                                                                             
+!! END OF JES SPOOL FILE !!
+ICH70001I KC03D5D  LAST ACCESS AT 22:19:04 ON SATURDAY, MAY 7, 2022
+IEFA111I KC03D5DA IS USING THE FOLLOWING JOB RELATED SETTINGS:
+         SWA=ABOVE,TIOT SIZE=32K,DSENQSHR=DISALLOW,GDGBIAS=JOB
+IEF236I ALLOC. FOR KC03D5DA JSTEP01
+IGD103I SMS ALLOCATED TO DDNAME STEPLIB
+IEF237I JES2 ALLOCATED TO SYSPRINT
+IEF237I JES2 ALLOCATED TO SYSIN
+IGD103I SMS ALLOCATED TO DDNAME FT05F001
+IEF237I JES2 ALLOCATED TO FT06F001
+IEF142I KC03D5DA JSTEP01 - STEP WAS EXECUTED - COND CODE 0000
+IGD104I KC00NIU.ASSIST.LOADLIB                       RETAINED,  DDNAME=STEPLIB 
+IEF285I   KC03D5D.KC03D5DA.JOB01601.D0000102.?         SYSOUT        
+IEF285I   KC03D5D.KC03D5DA.JOB01601.D0000101.?         SYSIN         
+IGD104I KC02322.CSCI360.DATASP22                     RETAINED,  DDNAME=FT05F001
+IEF285I   KC03D5D.KC03D5DA.JOB01601.D0000103.?         SYSOUT        
+IEF373I STEP/JSTEP01 /START 2022127.2219
+IEF032I STEP/JSTEP01 /STOP  2022127.2219 
+        CPU:     0 HR  00 MIN  00.01 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+        VIRT:   584K  SYS:   252K  EXT:        0K  SYS:    11336K
+        ATB- REAL:                  1056K  SLOTS:                     0K
+             VIRT- ALLOC:      13M SHRD:       0M
+IEF375I  JOB/KC03D5DA/START 2022127.2219
+IEF033I  JOB/KC03D5DA/STOP  2022127.2219 
+        CPU:     0 HR  00 MIN  00.01 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+!! END OF JES SPOOL FILE !!
+
+*** ASSIST 4.0/A2-05/15/82  470/V7A/0:OS/VS2  INS=SDFP7/X=BGHO, CHECK/TRC/=1180, OPTS=CDKMPR FROM PENN ST*NIU COMPSCI*LT            
+
+                                                                                                                                    
+
+                                                                                                               PAGE    1            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                      2 *********************************************************************                       
+                                      3 *                                                                   *                       
+                                      4 *                                                                   *                       
+                                      5 *  CSCI 360-1    PE1    ASSIGNMENT 10              SPRING 2022      *                       
+                                      6 *                                                                   *                       
+                                      7 *                                                                   *                       
+                                      8 *  DEVELOPER NAME: BERKLEY PHELPS                                   *                       
+                                      9 *        DUE DATE: 05/07/2022                                       *                       
+                                     10 *                                                                   *                       
+                                     11 *      This assignment adds four external subprograms to your       *                       
+                                     12 *      Assignment 8 program. Each subprogram will require at least  *                       
+                                     13 *      one parameter passed to it.                                  *                       
+                                     14 *********************************************************************                       
+                                     15 *                                                                                           
+000000                               16 $TBLENT  DSECT                                                                              
+000000                               17 $EMPID   DS    PL5   PACKS INTO 5 BYTES                                                     
+000005                               18 $HRPAY   DS    PL3   PACKS INTO 3 BYTES                                                     
+000008                               19 $HOURS   DS    PL3   PACKS INTO 3 BYTES                                                     
+00000B                               20 $DEDUCT  DS    PL3   PACKS INTO 3 BYTES                                                     
+00000E                               21 $BONUS   DS    PL3   PACKS INTO 3 BYTES                                                     
+000011                               22 $EMPNME  DS    CL25  STORE 25CHAR LNGTH                                                     
+                                     23 *                                                                                           
+000000                               24 PAYROLL3  CSECT                                                                             
+                                     25 *                                                                                           
+                                     26 *  STANDARD ENTRY LINKAGE ESTABLISHING R12 AS BASE REGISTER                                 
+                                     27 *                                                                                           
+000000 90EC D00C            0000C    28          STM   14,12,12(13)  SAVE REGS IN CALLER'S SAVE AREA                                
+000004 18CF                          29          LR    12,15         COPY CSECT ADDR INTO R12                                       
+000000                               30          USING PAYROLL3,12    ESTABLISH R12 AS THE BASE REG                                 
+000006 41E0 C08C            0008C    31          LA    14,REGSAVE    R14 POINTS TO THIS CSECT'S SAVE AREA                           
+00000A 50E0 D008            00008    32          ST    14,8(,13)     STORE ADDR OF THIS CSECT'S SAVE AREA                           
+00000E 50D0 E004            00004    33          ST    13,4(,14)     STORE ADDR OF CALLER'S SAVE AREA                               
+000012 18DE                          34          LR    13,14         POINT R13 AT THIS CSECT'S SAVE AREA                            
+                                     35 *                                                                                           
+000014 41B0 CFFF            00FFF    36          LA    11,4095(,12)                                                                 
+000018 41B0 B001            00001    37          LA    11,1(,11)                                                                    
+001000                               38          USING PAYROLL3+4096,11                                                             
+00001C 41A0 BFFF            00FFF    39          LA    10,4095(,11)                                                                 
+000020 41A0 A001            00001    40          LA    10,1(,10)                                                                    
+002000                               41          USING PAYROLL3+8192,10                                                             
+                                     42 *                                                                                           
+                                     43 * CALLING BUILDTBL SUB                                                                      
+                                     44 *                                                                                           
+000024 4110 C0D4            000D4    45          LA    1,BTPARAMS      R1 -> PARAMETERS FOR BUILDTBL                                
+000028 58F0 C048            00048    46          L     15,=V(BUILDTBL) R15 -> SUBPROGRAM BUILDTBL                                   
+00002C 05EF                          47          BALR  14,15           BRANCH TO BUILDTBL                                           
+                                     48 *                                                                                           
+00002E 4110 C0E4            000E4    49          LA    1,PTPARMS      R1 -> PARAMETERS FOR PROTABLE                                 
+000032 58F0 C04C            0004C    50          L     15,=V(PROCTBL) R15 -> SUBPROGRAM PROTABLE                                    
+000036 05EF                          51          BALR  14,15           BRANCH TO BUILDTBL                                           
+                                     52 *                                                                                           
+                                     53 *  STANDARD EXIT LINKAGE WITH RC OF 0 RETURNED IN R15                                       
+
+                                                                                                               PAGE    2            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                     54 *                                                                                           
+000038 1BFF                          55          SR    15,15        R15 = RETURN CODE OF 0                                          
+00003A 58D0 D004            00004    56          L     13,4(,13)    POINT R13 TO CALLER'S SAVE AREA                                 
+00003E 58E0 D00C            0000C    57          L     14,12(,13)   RESTORE REGISTER 14                                             
+000042 980C D014            00014    58          LM    0,12,20(13)  RESTORE R0 THRU R12                                             
+                                     59 *                                                                                           
+000046 07FE                          60          BR    14           RETURN TO CALLER                                                
+                                     61 *                                                                                           
+                                     62          LTORG                                                                              
+000048 000014A8                      63                =V(BUILDTBL)                                                                 
+00004C 00001658                      64                =V(PROCTBL)                                                                  
+                                     65 *                                                                                           
+                                     66 *                                                                                           
+                                     67 *  THE FOLLOWING TWO LINES PUTS A LABEL ON YOUR STORAGE ON A                                
+                                     68 *  32-BYTE BOUNDRY SO THAT YOU CAN FIND IT EASILY IN A DUMP                                 
+                                     69 *                                                                                           
+000060                               70          ORG   PAYROLL3+((*-PAYROLL3+31)/32)*32                                             
+000060 5C40D7D9D6C7D9C1              71          DC    C'* PROGRAM STORAGE FOR PAYROLL3'                                            
+                                     72 *                                                                                           
+                                     73 *                                                                                           
+                                     74 * PACKED DECIMAL VARIABLES                                                                  
+                                     75 *                                                                                           
+00007E 0000000C                      76 PFWHPCT  DC    PL4'0'         PACKED FEDERAL WITHHOLDING PERCENTAGE                         
+000082 0000000C                      77 PSWHPCT  DC    PL4'0'         PACKED STATE WITHHOLDING PERCENTAGE                           
+                                     78 *                                                                                           
+000086 00000C                        79 PEMPCTR  DC    PL3'0'         PACKED EMPLOYEE COUNTER (MAX 999)                             
+                                     80 *                                                                                           
+00008C                               81 REGSAVE  DS    18F          PROGRAM'S REGISTER SAVE AREA                                    
+                                     82 *                                                                                           
+0000D4 0000007E                      83 BTPARAMS DC    A(PFWHPCT)     FED WITHHOLDING                                               
+0000D8 00000082                      84          DC    A(PSWHPCT)     STA WITHHOLDING                                               
+0000DC 000000F4                      85          DC    A(EMPTBL)      EMPLOYEE TABLES                                               
+0000E0 00000086                      86          DC    A(PEMPCTR)     EMPLOYEE COUNTR                                               
+                                     87 *                                                                                           
+                                     88 *                                                                                           
+0000E4 0000007E                      89 PTPARMS  DC    A(PFWHPCT)     FED WITHHOLDING                                               
+0000E8 00000082                      90          DC    A(PSWHPCT)     STA WITHHOLDING                                               
+0000EC 000000F4                      91          DC    A(EMPTBL)      EMPLOYEE TABLES                                               
+0000F0 00000086                      92          DC    A(PEMPCTR)     EMPLOYEE COUNTR                                               
+                                     93 *                                                                                           
+                                     94 *                                                                                           
+0000F4 5C40404040404040              95 EMPTBL   DC    120CL42'*' TBL HOLDS 120 LINES, WITH 43 BYTES LONG                           
+                                     96 *                                                                                           
+                                     97 ****************************************************************                            
+                                     98 *                                                              *                            
+                                     99 * EXTERNAL SUBPROGRAM: BUILDTBL                                *                            
+                                    100 *                                                              *                            
+                                    101 ****************************************************************                            
+                                    102 *                                                                                           
+0014A8                              103 BUILDTBL  CSECT                                                                             
+                                    104 *                                                                                           
+                                    105 *  STANDARD ENTRY LINKAGE ESTABLISHING R12 AS BASE REGISTER                                 
+                                    106 *                                                                                           
+0014A8 90EC D00C            0000C   107          STM   14,12,12(13)  SAVE REGS IN CALLER'S SAVE AREA                                
+0014AC 18CF                         108          LR    12,15         COPY CSECT ADDR INTO R12                                       
+0014A8                              109          USING BUILDTBL,12    ESTABLISH R12 AS THE BASE REG                                 
+0014AE 41E0 C0C0            01568   110          LA    14,REGSAVE2    R14 POINTS TO THIS CSECT'S SAVE AREA                          
+
+                                                                                                               PAGE    3            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+0014B2 50E0 D008            00008   111          ST    14,8(,13)     STORE ADDR OF THIS CSECT'S SAVE AREA                           
+0014B6 50D0 E004            00004   112          ST    13,4(,14)     STORE ADDR OF CALLER'S SAVE AREA                               
+0014BA 18DE                         113          LR    13,14         POINT R13 AT THIS CSECT'S SAVE AREA                            
+                                    114 *                                                                                           
+                                    115 *                                                                                           
+0014BC 9825 1000            00000   116          LM    2,5,0(1)      R2 -> PFWHPCT(4) load register 2 -> 5                          
+                                    117 *                            R3 -> PSWHPCT(4)                                               
+                                    118 *                            R4 -> EMPTBL(42)                                               
+                                    119 *                            R5 -> PEMPCTR(3)                                               
+                                    120 *                                                                                           
+0014C0 E000 C110 0050 015B8         121          XREAD WHPCTREC,80      READ IN  FED AND STATE WITH                                 
+                                    122 *                                                                                           
+0014C6 F235 2000 C110 00000 015B8   123          PACK  0(4,2),IFED(6)   PACKING THE FED WITH                                        
+0014CC F235 3000 C116 00000 015BE   124          PACK  0(4,3),ISTATE(6) PACKING THE STA WITH                                        
+                                    125 *                                                                                           
+0014D2 1B66                         126          SR    6,6             CLEAR FOR EMPLOYEE COUNTER                                   
+                                    127 *                                                                                           
+000000                              128          USING $TBLENT,4        ESTABLISH DSECT ADDRESABILITY                               
+                                    129 *                                                                                           
+0014D4 E000 C160 0050 01608         130          XREAD RECORD,80       READ FIRST RECORD                                            
+                                    131 *                                                                                           
+0014DA 4770 C06C            01514   132 LOOP1    BNZ   ENDLOOP1                                                                     
+                                    133 *                                                                                           
+0014DE 4160 6001            00001   134          LA    6,1(,6)              INCREMENT EMPLOYEE CNTR                                 
+                                    135 *                                                                                           
+0014E2 F247 4000 C160 00000 01608   136          PACK  $EMPID(5),IEMPID(8)   EMPLOYEE ID INTO TABLE                                 
+0014E8 F224 4005 C168 00005 01610   137          PACK  $HRPAY(3),IHRPAY(5)   EMPLOYEE HR PAY INTO TABLE                             
+0014EE F224 4008 C16D 00008 01615   138          PACK  $HOURS(3),IHOURS(5)   EMPLOYEE HOURS INTO TABLE                              
+0014F4 F224 400B C172 0000B 0161A   139          PACK  $DEDUCT(3),IDEDUCT(5) EMPLOYEE DEDUCT INTO TABLE                             
+0014FA F224 400E C177 0000E 0161F   140          PACK  $BONUS(3),IBONUS(5)   EMPLOYEE BONUS INTO TABLE                              
+001500 D218 4011 C17C 00011 01624   141          MVC   $EMPNME(25),IEMPNE   EMPLOYEE NAME INTO TABLE                                
+                                    142 *                                                                                           
+001506 4140 402A            0002A   143          LA    4,42(,4)   INCREMENT TABLE POINTER TO NEXT ENTRY                             
+                                    144 *                                                                                           
+00150A E000 C160 0050 01608         145          XREAD RECORD,80  READING NEXT RECORD                                               
+                                    146 *                                                                                           
+001510 47F0 C032            014DA   147          B     LOOP1                   BRINGS BACK TO START OF THE LOOP                     
+                                    148 *                                                                                           
+001514 4E60 C108            015B0   149 ENDLOOP1 CVD   6,TEMP                  CONVERTS TO DECIMAL                                  
+001518 F822 5000 C10D 00000 015B5   150          ZAP   0(3,5),TEMP+5(3)        GET ENTRY COUNT                                      
+                                    151 *                                                                                           
+00151E                              152          DROP 4                                                                             
+                                    153 *                                                                                           
+                                    154 *   STANDARD EXIT LINKAGE WITH RC OF 0 RETUNED IN R15                                       
+                                    155 *                                                                                           
+00151E 1BFF                         156          SR    15,15                   R15 = RETURN OF CODE 0                               
+001520 58D0 D004            00004   157          L     13,4(,13)         POINTS TO REG 13 TO CALLER'S SAVE AREA                     
+001524 58E0 D00C            0000C   158          L     14,12(,13)              RESTORE REG 14                                       
+001528 980C D014            00014   159          LM    0,12,20(13)             RESTORE REG 0-12                                     
+                                    160 *                                                                                           
+00152C 07FE                         161          BR    14                      RETURN TO CALLER                                     
+                                    162 *                                                                                           
+                                    163          LTORG                                                                              
+                                    164 *                                                                                           
+                                    165 * THE FOLLOWING TWO LINES PUTS A LABLE ON STORAGE ON A 32-BYTE BOUNDRY                      
+                                    166 * SO YOU CAN FIND IT EASILY IN A XDUMP                                                      
+                                    167 *                                                                                           
+
+                                                                                                               PAGE    4            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001548                              168          ORG   BUILDTBL+((*-BUILDTBL+31)/32)*32                                             
+001548 5C40D7D9D6C7D9C1             169          DC    C'* PROGRAM STORAGE FOR PAYROLL3'                                            
+                                    170 *                                                                                           
+001568                              171 REGSAVE2 DS    18F                     PROGRAM'S REG SAVE AREA                              
+                                    172 *                                                                                           
+0015B0                              173 TEMP     DS    D'0'                    CONVERTS TO DECIMAL                                  
+                                    174 *                                                                                           
+0015B8                              175 WHPCTREC DS    0H                                                                           
+0015B8                              176 IFED     DS    ZL6                     PACKS INTO 4 BYTS                                    
+0015BE                              177 ISTATE   DS    ZL6                     PACKS INTO 4 BYTS                                    
+0015C4                              178          DS    CL68                                                                         
+                                    179 *                                                                                           
+001608                              180 RECORD   DS    0H                                                                           
+001608                              181 IEMPID   DS    ZL8                     PACKS INTO 5 BYTS                                    
+001610                              182 IHRPAY   DS    ZL5                     PACKS INTO 3 BYTES                                   
+001615                              183 IHOURS   DS    ZL5                     PACKS INTO 3 BYTES                                   
+00161A                              184 IDEDUCT  DS    ZL5                     PACKS INTO 3 BYTES                                   
+00161F                              185 IBONUS   DS    ZL5                     PACKS INTO 3 BYTES                                   
+001624                              186 IEMPNE   DS    CL25                                                                         
+00163D                              187          DS    CL27                                                                         
+                                    188 *                                                                                           
+                                    189 *                                                                                           
+                                    190 *                                                                                           
+                                    191 *                                                                                           
+                                    192 ****************************************************************                            
+                                    193 *  EXTERNAL SUBPROGRAM: PROCTBL                                *                            
+                                    194 ****************************************************************                            
+                                    195 *                                                                                           
+                                    196 *                                                                                           
+001658                              197 PROCTBL  CSECT                                                                              
+                                    198 *                                                                                           
+                                    199 *  STANDARD ENTRY LINKAGE ESTABLISHING R12 AS BASE REGISTER                                 
+                                    200 *                                                                                           
+001658 90EC D00C            0000C   201          STM   14,12,12(13)       SAVE REGS IN CALLER'S SAVE AREA                           
+00165C 18CF                         202          LR    12,15                   COPY CSECT ADDR INTO R12                             
+001658                              203          USING PROCTBL,12         ESTABLISH R12 AS THE BASE REG                             
+00165E 41E0 CA08            02060   204          LA    14,REGSAVE3         R14 POINTS TO THIS CSECT'S SAVE AREA                     
+001662 50E0 D008            00008   205          ST    14,8(,13)          STORE ADDR OF THIS CSECT'S SAVE AREA                      
+001666 50D0 E004            00004   206          ST    13,4(,14)          STORE ADDR OF CALLER'S SAVE AREA                          
+00166A 18DE                         207          LR    13,14              POINT R13 AT THIS CSECT'S SAVE AREA                       
+                                    208 *                                                                                           
+                                    209 *                                                                                           
+00166C 9825 1000            00000   210          LM    2,5,0(1)                R2 -> PFWHPCT(3)                                     
+                                    211 *                                      R3 -> PSWHPCT(3)                                     
+                                    212 *                                      R4 -> EMPTBL                                         
+                                    213 *                                      R5 -> PEMPCTR(3)                                     
+                                    214 *                                                                                           
+001670 5020 C904            01F5C   215          ST   2,CNPPARMS+8             MOVE 2 PLACES IN PARAMS                              
+001674 5030 C90C            01F64   216          ST   3,CNPPARMS+16            MOVE 4 PLACES IN PARAMS                              
+                                    217 *                                                                                           
+001678 5050 C918            01F70   218          ST   5,CAPARMS+4              MOVE 1 PLACE IN PARAMS                               
+                                    219 *                                                                                           
+000000                              220          USING $TBLENT,4               DSECT ACCESIABLITY                                   
+                                    221 *                                                                                           
+00167C 1B88                         222          SR    8,8                     PACKED DECIMAL PAGE CTR                              
+00167E 5890 C2C0            01918   223          L     9,=F'999'               SET LINE COUNTER TO HIGH VALUE                       
+                                    224 *                                                                                           
+
+                                                                                                               PAGE    5            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001682 F822 C33E 5000 01996 00000   225          ZAP   PCNTTEMP(3),0(3,5)      HOLDING TEMP INFO IN VALUE                           
+                                    226 *                                                                                           
+001688 9240 C978      01FD0         227 LOOP2    MVI   DETAIL+1,C' '                                                                
+00168C D282 C979 C978 01FD1 01FD0   228          MVC   DETAIL+2(131),DETAIL+1                                                       
+                                    229 *                                                                                           
+001692 F844 C930 4000 01F88 00000   230          ZAP   PEMPID(5),$EMPID(5)                                                          
+001698 D20B C976 C2D1 01FCE 01929   231          MVC   OEMPID-2(12),XCTR1      FORMATTING                                           
+00169E DE0B C976 C930 01FCE 01F88   232          ED    OEMPID-2(12),PEMPID    FILLING OUTPUT                                        
+0016A4 92F0 C977      01FCF         233          MVI   DETAIL,C'0'                                                                  
+                                    234 *                                                                                           
+0016A8 D218 C984 4011 01FDC 00011   235          MVC   OEMPNME(25),$EMPNME     MOVING NAME OUTPUT                                   
+                                    236 *                                                                                           
+0016AE 4110 C99F            01FF7   237          LA    1,OPAYRATE                                                                   
+0016B2 D206 C99F C2F4 01FF7 0194C   238          MVC   OPAYRATE(7),XCTR4       FORMATTING                                           
+0016B8 DF06 C99F 4005 01FF7 00005   239          EDMK  OPAYRATE(7),$HRPAY      FILLING OUTPUT                                       
+0016BE 0610                         240          BCTR  1,0                     DECREMENT REGISTER                                   
+0016C0 925B 1000      00000         241          MVI   0(1),C'$'               MOVING $                                             
+0016C4 D206 C9A8 C2F4 02000 0194C   242          MVC   OHOURS(7),XCTR4         FORMATTING                                           
+0016CA DE06 C9A8 4008 02000 00008   243          ED    OHOURS(7),$HOURS        FILLING OUTPUT                                       
+                                    244 *                                                                                           
+0016D0 F852 C941 4008 01F99 00008   245          ZAP   PEMPGPAY(6),$HOURS(3)   COPY HOURS TO GROSS PAY                              
+0016D6 FC52 C941 4005 01F99 00005   246          MP    PEMPGPAY(6),$HRPAY      MULTIPLY GROSS BY HOURS WRK                          
+0016DC F055 C941 003E 01F99 0003E   247          SRP   PEMPGPAY(6),64-2,5      DECIMAL REMOVAL OF 2                                 
+0016E2 FB52 C941 400B 01F99 0000B   248          SP    PEMPGPAY(6),$DEDUCT     SUBTRACTING DEDUCTION                                
+0016E8 FA52 C941 400E 01F99 0000E   249          AP    PEMPGPAY(6),$BONUS      ADDING BONUS                                         
+                                    250 *                                                                                           
+0016EE FA65 C959 C941 01FB1 01F99   251          AP    PTGRPAY(7),PEMPGPAY(6)  ADDING                                               
+0016F4 4110 C722            01D7A   252          LA    1,OTLGRO+11             LOADING                                              
+0016F8 D211 C717 C2DC 01D6F 01934   253          MVC   OTLGRO(18),XCTR2        FORMATTING                                           
+0016FE DF11 C717 C959 01D6F 01FB1   254          EDMK  OTLGRO(18),PTGRPAY      LODING TO PRINT                                      
+001704 0610                         255          BCTR  1,0                     DECREMENT REGISTER                                   
+001706 925B 1000      00000         256          MVI   0(1),C'$'               MOVING $ INFRONT                                     
+                                    257 *                                                                                           
+00170A 4110 C9C0            02018   258          LA    1,OGROSS+11             LOAD ADDRESS                                         
+00170E D20E C9B5 C2FB 0200D 01953   259          MVC   OGROSS(15),XCTR5        FORMATTING                                           
+001714 DF0E C9B5 C941 0200D 01F99   260          EDMK  OGROSS(15),PEMPGPAY     LOADING PRINT                                        
+00171A 0610                         261          BCTR  1,0                     DECREMENT REGISTER                                   
+00171C 925B 1000      00000         262          MVI   0(1),C'$'               MOVING $                                             
+                                    263 *                                                                                           
+001720 4110 C8FC            01F54   264          LA    1,CNPPARMS              R1 -> PARAMETERS FOR CALCNPAY                        
+001724 58F0 C2C4            0191C   265          L     15,=V(CALCNPAY)         R15 -> SUBPROGRAM CALCNPAY                           
+001728 05EF                         266          BALR  14,15                   BRANCH TO BUILDTBL                                   
+                                    267 *                                                                                           
+00172A FA65 C960 C947 01FB8 01F9F   268          AP    PTFWITH(7),PFEDWITH(6)  ADDING                                               
+001730 4110 C7A3            01DFB   269          LA    1,OTLFED+11             LOADING ADDRESS                                      
+001734 D211 C798 C2DC 01DF0 01934   270          MVC   OTLFED(18),XCTR2        FORMATTING                                           
+00173A DF11 C798 C960 01DF0 01FB8   271          EDMK  OTLFED(18),PTFWITH      LOADING INFROMATION                                  
+001740 0610                         272          BCTR  1,0                     DECREMENT FERGISTER                                  
+001742 925B 1000      00000         273          MVI   0(1),C'$'               MOVE $                                               
+                                    274 *                                                                                           
+001746 D20E C9C9 C2FB 02021 01953   275          MVC   OFED(15),XCTR5          FORMATTING                                           
+00174C DF0E C9C9 C947 02021 01F9F   276          EDMK  OFED(15),PFEDWITH       FILLING OUTPUT WITH PACKED                           
+001752 0610                         277          BCTR  1,0                     DECREMENT                                            
+001754 925B 1000      00000         278          MVI   0(1),C'$'               MOVING $                                             
+                                    279 *                                                                                           
+001758 FA65 C967 C94D 01FBF 01FA5   280          AP    PTSWITH(7),PSTWITH(6)   ADD TOTAL                                            
+00175E 4110 C823            01E7B   281          LA    1,OTLSTA+11             LOADING ADDRESS                                      
+
+                                                                                                               PAGE    6            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001762 D211 C818 C2DC 01E70 01934   282          MVC   OTLSTA(18),XCTR2        FORMATTING                                           
+001768 DF11 C818 C967 01E70 01FBF   283          EDMK  OTLSTA(18),PTSWITH      MOVING INFO                                          
+00176E 0610                         284          BCTR  1,0                     DECREMENT                                            
+001770 925B 1000      00000         285          MVI   0(1),C'$'               PUT $                                                
+                                    286 *                                                                                           
+001774 4110 C9E6            0203E   287          LA    1,OSTATE+11             LOAD ADDRESS                                         
+001778 D20E C9DB C2FB 02033 01953   288          MVC   OSTATE(15),XCTR5        FORMATTING                                           
+00177E DF0E C9DB C94D 02033 01FA5   289          EDMK  OSTATE(15),PSTWITH      MOVING INFO                                          
+001784 0610                         290          BCTR  1,0                     DECREMENT                                            
+001786 925B 1000      00000         291          MVI   0(1),C'$'               PUTTIGN $ IN                                         
+                                    292 *                                                                                           
+00178A FA65 C96E C953 01FC6 01FAB   293          AP    PTNETPAY(7),PEMPNPAY(6) ADDING NETPAY FOR TOTAL ERROR                        
+001790 4110 C8A3            01EFB   294          LA    1,OTLNET+11             LOADING ADDRESS                                      
+001794 D211 C898 C2DC 01EF0 01934   295          MVC   OTLNET(18),XCTR2        FORMATTING                                           
+00179A DF11 C898 C96E 01EF0 01FC6   296          EDMK  OTLNET(18),PTNETPAY     MOVING TO OUTPUT                                     
+0017A0 0610                         297          BCTR  1,0                     DECREMENT REG                                        
+0017A2 925B 1000      00000         298          MVI   0(1),C'$'               PLACE $                                              
+                                    299 *                                                                                           
+0017A6 4110 C9F8            02050   300          LA    1,ONET+11               LOAD ADD                                             
+0017AA D20E C9ED C2FB 02045 01953   301          MVC   ONET(15),XCTR5          FORMAT                                               
+0017B0 DF0E C9ED C953 02045 01FAB   302          EDMK  ONET(15),PEMPNPAY       MOVING TO OUT                                        
+0017B6 0610                         303          BCTR  1,0                     DECREMENT                                            
+0017B8 925B 1000      00000         304          MVI   0(1),C'$'               PLACE $                                              
+                                    305 *                                                                                           
+0017BC 4160 6001            00001   306          LA    6,1(,6)                                                                      
+                                    307 *                                                                                           
+0017C0 5990 C2C8            01920   308          C     9,=F'17'       COMPARE CONTENTS OF REG 9 TO 16                               
+0017C4 4740 C1AA            01802   309          BL    NOHDRS         SEARCH FOR THE COMPARE                                        
+                                    310 *                                                                                           
+                                    311 *                                                                                           
+0017C8 4180 8001            00001   312          LA    8,1(,8)              ADD ONE TO PAGE COUNTER                                 
+0017CC 4E80 C348            019A0   313          CVD   8,TEMP2                 CONVERT TO DEC                                       
+0017D0 F817 C92D C348 01F85 019A0   314          ZAP   PPAGCTR(2),TEMP2(8)    COPY                                                  
+0017D6 D204 C45D C2FB 01AB5 01953   315          MVC   HOLDCNTR(5),XCTR5       FORMAT                                               
+0017DC DE04 C45D C92D 01AB5 01F85   316          ED    HOLDCNTR(5),PPAGCTR    MOV TO PRINT                                          
+                                    317 *                                                                                           
+0017E2 E020 C3DC 0085 01A34         318          XPRNT HEADER1,133    PRINT HEADER 1                                                
+0017E8 E020 C462 0085 01ABA         319          XPRNT HEADER2,133    PRINT HEADER 2                                                
+0017EE E020 C4E7 0085 01B3F         320          XPRNT COLHDR1,133    PRINT COL 1                                                   
+0017F4 E020 C56C 0085 01BC4         321          XPRNT COLHDR2,133    PRINT COL 2                                                   
+0017FA E020 C5F1 0085 01C49         322          XPRNT HYPHENS,133    PRINT HYTHENS                                                 
+                                    323 *                                                                                           
+001800 1B99                         324          SR    9,9            CLEAR LINE COUNTER                                            
+                                    325 *                                                                                           
+001802 E020 C977 0085 01FCF         326 NOHDRS   XPRNT DETAIL,133     PRINT THE EMPLOYEE DETAIL RECORD                              
+                                    327 *                                                                                           
+001808 4190 9001            00001   328          LA     9,1(,9)             INCREMENT BY 1                                          
+                                    329 *                                                                                           
+00180C 4140 402A            0002A   330          LA    4,42(,4)             R4 -> NEXT ENTRY OF TABLE                               
+                                    331 *                                                                                           
+001810 FB20 C33E C2D0 01996 01928   332          SP    PCNTTEMP,=PL1'1'     SUBTRACT 1 FROM TEMP 177                                
+001816 4770 C030            01688   333          BNZ   LOOP2                BRANCHES TO TOP OF LOOP                                 
+                                    334 *                                                                                           
+00181A 4180 8001            00001   335          LA    8,1(,8)                 ADD ONE TO PAGE CTR                                  
+00181E 4E80 C348            019A0   336          CVD   8,TEMP2                 CONVERT TO DEC                                       
+001822 F817 C92D C348 01F85 019A0   337          ZAP   PPAGCTR(2),TEMP2(8)    COPY                                                  
+001828 D204 C45D C30A 01AB5 01962   338          MVC   HOLDCNTR(5),XCTR6       FORMAT                                               
+
+                                                                                                               PAGE    7            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+00182E DE04 C45D C92D 01AB5 01F85   339          ED    HOLDCNTR(5),PPAGCTR    MOVING IN TO PRINT                                    
+                                    340 *                                                                                           
+001834 E020 C3DC 0085 01A34         341          XPRNT HEADER1,133             PRINT HEADER 1                                       
+00183A E020 C462 0085 01ABA         342          XPRNT HEADER2,133             PRINT HEADER 2                                       
+001840 E020 C350 0085 019A8         343          XPRNT TOTALS,133              PRINT TOTALS                                         
+                                    344 *                                                                                           
+001846 D205 C69B C2EE 01CF3 01946   345          MVC   OEMPIDTL(6),XCTR3       FORMAT                                               
+00184C DE05 C69B 5000 01CF3 00000   346          ED    OEMPIDTL(6),0(5)        MOVING IN                                            
+                                    347 *                                                                                           
+001852 F866 C920 C959 01F78 01FB1   348          ZAP   PTOTAL(7),PTGRPAY(7)    STORE TOTAL                                          
+                                    349 *                                                                                           
+001858 4110 C914            01F6C   350          LA    1,CAPARMS               R1 -> PARAMETERS FOR CALCNPAY                        
+00185C 58F0 C2CC            01924   351          L     15,=V(CALCAVG)          R15 -> SUBPROGRAM CALCNPAY                           
+001860 05EF                         352          BALR  14,15                   BRANCH TO BUILDTBL                                   
+                                    353 *                                                                                           
+001862 4110 C75B            01DB3   354          LA    1,OAVEGRO+11            LOADING                                              
+001866 D20E C750 C2FB 01DA8 01953   355          MVC   OAVEGRO(15),XCTR5       FORMATTING                                           
+00186C DF0E C750 C927 01DA8 01F7F   356          EDMK  OAVEGRO(15),PAVG        PLACE IN PRINT                                       
+001872 0610                         357          BCTR  1,0                     DECREMENT                                            
+001874 925B 1000      00000         358          MVI   0(1),C'$'               PLACE $                                              
+                                    359 *                                                                                           
+001878 F866 C920 C960 01F78 01FB8   360          ZAP   PTOTAL(7),PTFWITH(7)    STORE TOTAL                                          
+                                    361 *                                                                                           
+00187E 4110 C914            01F6C   362          LA    1,CAPARMS               R1 -> PARAMETERS FOR CALCNPAY                        
+001882 58F0 C2CC            01924   363          L     15,=V(CALCAVG)          R15 -> SUBPROGRAM CALCNPAY                           
+001886 05EF                         364          BALR  14,15                   BRANCH TO BUILDTBL                                   
+                                    365 *                                                                                           
+001888 4110 C7DC            01E34   366          LA    1,OAVGFED+11            LOADING                                              
+00188C D20E C7D1 C2FB 01E29 01953   367          MVC   OAVGFED(15),XCTR5       FORMATTING                                           
+001892 DF0E C7D1 C927 01E29 01F7F   368          EDMK  OAVGFED(15),PAVG        PLACE IN PRINT                                       
+001898 0610                         369          BCTR  1,0                     DECREMENT                                            
+00189A 925B 1000      00000         370          MVI   0(1),C'$'               PLACE $                                              
+                                    371 *                                                                                           
+00189E F866 C920 C967 01F78 01FBF   372          ZAP   PTOTAL(7),PTSWITH(7)    STORE TOTAL                                          
+                                    373 *                                                                                           
+0018A4 4110 C914            01F6C   374          LA    1,CAPARMS               R1 -> PARAMETERS FOR CALCNPAY                        
+0018A8 58F0 C2CC            01924   375          L     15,=V(CALCAVG)          R15 -> SUBPROGRAM CALCNPAY                           
+0018AC 05EF                         376          BALR  14,15                   BRANCH TO BUILDTBL                                   
+                                    377 *                                                                                           
+0018AE 4110 C85C            01EB4   378          LA    1,OAVGSTA+11            LOADING                                              
+0018B2 D20E C851 C2FB 01EA9 01953   379          MVC   OAVGSTA(15),XCTR5       FORMATTING                                           
+0018B8 DF0E C851 C927 01EA9 01F7F   380          EDMK  OAVGSTA(15),PAVG        PLACE IN PRINT                                       
+0018BE 0610                         381          BCTR  1,0                     DECREMENT                                            
+0018C0 925B 1000      00000         382          MVI   0(1),C'$'               PLACE $                                              
+                                    383 *                                                                                           
+0018C4 F866 C920 C96E 01F78 01FC6   384          ZAP   PTOTAL(7),PTNETPAY(7)   STORE TOTAL                                          
+                                    385 *                                                                                           
+0018CA 4110 C914            01F6C   386          LA    1,CAPARMS               R1 -> PARAMETERS FOR CALCNPAY                        
+0018CE 58F0 C2CC            01924   387          L     15,=V(CALCAVG)          R15 -> SUBPROGRAM CALCNPAY                           
+0018D2 05EF                         388          BALR  14,15                   BRANCH TO BUILDTBL                                   
+                                    389 *                                                                                           
+0018D4 4110 C8DC            01F34   390          LA    1,OAVGNET+11            LOADING                                              
+0018D8 D20E C8D1 C2FB 01F29 01953   391          MVC   OAVGNET(15),XCTR5       FORMATTING                                           
+0018DE DF0E C8D1 C927 01F29 01F7F   392          EDMK  OAVGNET(15),PAVG        PLACE IN PRINT                                       
+0018E4 0610                         393          BCTR  1,0                     DECREMENT                                            
+0018E6 925B 1000      00000         394          MVI   0(1),C'$'               PLACE $                                              
+                                    395 *                                                                                           
+
+                                                                                                               PAGE    8            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                    396 *                                                                                           
+0018EA E020 C676 0085 01CCE         397          XPRNT OTEMNBR,133             PRINT THE NUMBER OF EMPLOYEE                         
+0018F0 E020 C6FB 0085 01D53         398          XPRNT OAVGGRO,133             PRINT THE EMPLOYEE GROSS RECORD                      
+0018F6 E020 C77C 0085 01DD4         399          XPRNT OAVTLFED,133            PRINT THE EMPLOYEE FED RECORD                        
+0018FC E020 C7FC 0085 01E54         400          XPRNT OAVGLSTA,133            PRINT THE EMPLOYEE STA RECORD                        
+001902 E020 C87C 0085 01ED4         401          XPRNT OAVTLNET,133            PRINT THE EMPLOYEE NET RECORD                        
+                                    402 *                                                                                           
+001908                              403          DROP 4                                                                             
+                                    404 *                                                                                           
+                                    405 *  STANDARD EXIT LINKAGE WITH RC OF 0 RETURNED IN R15                                       
+                                    406 *                                                                                           
+001908 1BFF                         407          SR    15,15        R15 = RETURN CODE OF 0                                          
+00190A 58D0 D004            00004   408          L     13,4(,13)    POINT R13 TO CALLER'S SAVE AREA                                 
+00190E 58E0 D00C            0000C   409          L     14,12(,13)   RESTORE REGISTER 14                                             
+001912 980C D014            00014   410          LM    0,12,20(13)  RESTORE R0 THRU R12                                             
+                                    411 *                                                                                           
+001916 07FE                         412          BR    14           RETURN TO CALLER                                                
+                                    413 *                                                                                           
+                                    414 *                                                                                           
+                                    415          LTORG                                                                              
+001918 000003E7                     416                =F'999'                                                                      
+00191C 000020A8                     417                =V(CALCNPAY)                                                                 
+001920 00000011                     418                =F'17'                                                                       
+001924 00002198                     419                =V(CALCAVG)                                                                  
+001928 1C                           420                =PL1'1'                                                                      
+001929 F020202060202020             421 XCTR1    DC    X'F020202060202020202120'                                                    
+001934 4020206B2020206B             422 XCTR2    DC    X'4020206B2020206B2020206B2021204B2020'                                      
+001946 402020212020                 423 XCTR3    DC    X'402020212020'                                                              
+00194C 402021204B2020               424 XCTR4    DC    X'402021204B2020'                                                            
+001953 402020206B202020             425 XCTR5    DC    X'402020206B2020206B2021204B2020'                                            
+001962 4020202021                   426 XCTR6    DC    X'4020202021'                                                                
+                                    427 *                                                                                           
+                                    428 *                                                                                           
+                                    429 * THE FOLLOWING TWO LINES PUTS A LABLE ON STORAGE ON A 32-BYTE BOUNDRY                      
+                                    430 * SO YOU CAN FIND IT EASILY IN A XDUMP                                                      
+                                    431 *                                                                                           
+001978                              432          ORG   PROCTBL+((*-PROCTBL+31)/32)*32                                               
+001978 5C40D7D9D6C7D9C1             433          DC    C'* PROGRAM STORAGE FOR PAYROLL3'                                            
+                                    434 *                                                                                           
+                                    435 *                                                                                           
+001996                              436 PCNTTEMP DS    PL3'0'                  HOLDS 177 VALUE TO DECREMENT                         
+0019A0                              437 TEMP2    DS    D'0'                    USED TO INCREMENT LINE CTR                           
+                                    438 *                                                                                           
+                                    439 *                                                                                           
+0019A8 40                           440 TOTALS   DC    C' '                    CARRAGE CONTROL                                      
+0019A9 4040404040404040             441          DC    62C' '                  SPACING                                              
+0019E7 E3D6E3C1D3E2                 442          DC    C'TOTALS'                                                                    
+0019ED 4040404040404040             443          DC    71C' '                  SPACING                                              
+                                    444 *                                                                                           
+                                    445 *                                                                                           
+001A34 F0                           446 HEADER1  DC   C'0'  CARRAGE CONTROL                                                         
+001A35 4040404040404040             447          DC   50C' '                                                                        
+001A67 E2E3C1E3C540D6C6             448          DC   C'STATE OF ILLINOIS NATIONAL BANK'                                            
+001A86 4040404040404040             449          DC   41C' '                                                                        
+001AAF D7C1C7C57A40                 450          DC   C'PAGE: '                                                                     
+001AB5                              451 HOLDCNTR DS   CL5                                                                           
+                                    452 *                                                                                           
+
+                                                                                                               PAGE    9            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001ABA 40                           453 HEADER2  DC   C' '                     CARRAGE CONTROL                                      
+001ABB 4040404040404040             454          DC   48C' '                                                                        
+001AEB E2C5D4C960D4D6D5             455          DC   C'SEMI-MONTHLY EMPLOYEE PAYROLL REPORT'                                       
+001B0F 4040404040404040             456          DC   48C' '                                                                        
+                                    457 *                                                                                           
+001B3F F0                           458 COLHDR1  DC   C'0'  CARRAGE CONTROL                                                         
+001B40 C5D4D7D3D6E8C5C5             459          DC   C'EMPLOYEE'                                                                   
+001B48 404040                       460          DC   3C' '  SPACE                                                                  
+001B4B C5D4D7D3D6E8C5C5             461          DC   C'EMPLOYEE'                                                                   
+001B53 4040404040404040             462          DC   21C' '  SPACE                                                                 
+001B68 C8D6E4D9D3E8                 463          DC   C'HOURLY'                                                                     
+001B6E 4040404040                   464          DC   5C' '  SPACE                                                                  
+001B73 C8D6E4D9E2                   465          DC   C'HOURS'                                                                      
+001B78 4040404040404040             466          DC   12C' '  SPACE                                                                 
+001B84 C5D4D7D3D6E8C5C5             467          DC   C'EMPLOYEE'                                                                   
+001B8C 40404040                     468          DC   4C' '  SPACE                                                                  
+001B90 C5D4D7D3D6E8C5C5             469          DC   C'EMPLOYEE FEDERAL'                                                           
+001BA0 40404040                     470          DC   4C' '  SPACE                                                                  
+001BA4 C5D4D7D3D6E8C5C5             471          DC   C'EMPLOYEE STATE'                                                             
+001BB2 4040404040404040             472          DC   10C' '  SPACE                                                                 
+001BBC C5D4D7D3D6E8C5C5             473          DC   C'EMPLOYEE'                                                                   
+                                    474 *                                                                                           
+001BC4 40                           475 COLHDR2  DC   C' ' CARRAGE CONTROL                                                          
+001BC5 C9C4                         476          DC   C'ID'                                                                         
+001BC7 4040404040404040             477          DC   9C' '  SPACE                                                                  
+001BD0 D5C1D4C5                     478          DC   C'NAME'                                                                       
+001BD4 4040404040404040             479          DC   28C' '  SPACE                                                                 
+001BF0 D7C1E8                       480          DC   C'PAY'                                                                        
+001BF3 40404040                     481          DC   4C' '  SPACE                                                                  
+001BF7 E6D6D9D2C5C4                 482          DC   C'WORKED'                                                                     
+001BFD 4040404040404040             483          DC   11C' '  SPACE                                                                 
+001C08 C7D9D6E2E240D7C1             484          DC   C'GROSS PAY'                                                                  
+001C11 4040404040404040             485          DC   9C' '  SPACE                                                                  
+001C1A E6C9E3C8C8D6D3C4             486          DC   C'WITHHOLDING'                                                                
+001C25 40404040404040               487          DC   7C' '  SPACE                                                                  
+001C2C E6C9E3C8C8D6D3C4             488          DC   C'WITHHOLDING'                                                                
+001C37 4040404040404040             489          DC   11C' '  SPACE                                                                 
+001C42 D5C5E340D7C1E8               490          DC   C'NET PAY'                                                                    
+                                    491 *                                                                                           
+001C49 40                           492 HYPHENS  DC   C' '                     CARRAGE CONTROL                                      
+001C4A 6060606060606060             493          DC   9C'-'                    DASH                                                 
+001C53 4040                         494          DC   2C' '                    SPACING                                              
+001C55 6060606060606060             495          DC   25C'-'                   DASH                                                 
+001C6E 404040                       496          DC   3C' '                    SPACING                                              
+001C71 60606060606060               497          DC   7C'-'                    DASH                                                 
+001C78 404040                       498          DC   3C' '                    SPACING                                              
+001C7B 60606060606060               499          DC   7C'-'                    DASH                                                 
+001C82 4040404040                   500          DC   5C' '                    SPACING                                              
+001C87 6060606060606060             501          DC   15C'-'                   DASH                                                 
+001C96 40404040                     502          DC   4C' '                    SPACING                                              
+001C9A 6060606060606060             503          DC   16C'-'                   DASH                                                 
+001CAA 40404040                     504          DC   4C' '                    SPACING                                              
+001CAE 6060606060606060             505          DC   14C'-'                   DASH                                                 
+001CBC 404040                       506          DC   3C' '                    SPACING                                              
+001CBF 6060606060606060             507          DC   15C'-'                   DASH                                                 
+                                    508 *                                                                                           
+001CCE F0                           509 OTEMNBR  DC    C'0'                    CARRIAGE CONTROL CHARACTER                           
+
+                                                                                                               PAGE   10            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001CCF 404040404040                 510          DC    6C' '                  SPACING                                               
+001CD5 D5E4D4C2C5D940D6             511          DC    C'NUMBER OF EMPLOYEES:'                                                      
+001CE9 4040404040404040             512          DC    10C' '  SPACE                                                                
+001CF3                              513 OEMPIDTL DS    CL6                                                                          
+001CF9 4040404040404040             514          DC    90C' '                  SPACING                                              
+                                    515 *                                                                                           
+001D53 F0                           516 OAVGGRO  DC    C'0'                    CARRIAGE CONTROL CHARACTER                           
+001D54 4040404040404040             517          DC    10C' '                  SPACING                                              
+001D5E E3D6E3C1D340C7D9             518          DC    C'TOTAL GROSS PAY:'                                                          
+001D6E 40                           519          DC    1C' '                   SPACING                                              
+001D6F                              520 OTLGRO   DS    CL17                                                                         
+001D80 4040404040404040             521          DC    21C' '                  SPACING                                              
+001D95 C1E5C5D9C1C7C540             522          DC    C'AVERAGE GROSS PAY:'                                                        
+001DA7 40                           523          DC    1C' '                   SPACING                                              
+001DA8                              524 OAVEGRO  DS    CL10                                                                         
+001DB2 4040404040404040             525          DC    34C' '                  SPACING                                              
+                                    526 *                                                                                           
+001DD4 F0                           527 OAVTLFED DC    C'0'                    CARRIAGE CONTROL CHARACTER                           
+001DD5 E3D6E3C1D340C6C5             528          DC    C'TOTAL FEDERAL WITHHOLDING:'                                                
+001DEF 40                           529          DC    1C' '                                                                        
+001DF0                              530 OTLFED   DS    CL18                                                                         
+001E02 4040404040404040             531          DC    10C' '                  SPACING                                              
+001E0C C1E5C5D9C1C7C540             532          DC    C'AVERAGE FEDERAL WITHHOLDING:'                                              
+001E28 40                           533          DC    1C' '                                                                        
+001E29                              534 OAVGFED  DS    CL10                                                                         
+001E33 4040404040404040             535          DC    33C' '                  SPACING                                              
+                                    536 *                                                                                           
+001E54 F0                           537 OAVGLSTA DC    C'0'                    CARRIAGE CONTROL CHARACTER                           
+001E55 4040                         538          DC    2C' '                                                                        
+001E57 E3D6E3C1D340E2E3             539          DC    C'TOTAL STATE WITHHOLDING: '                                                 
+001E70                              540 OTLSTA   DS    CL18                                                                         
+001E82 4040404040404040             541          DC    12C' '  SPACE                                                                
+001E8E C1E5C5D9C1C7C540             542          DC    C'AVERAGE STATE WITHHOLDING:'                                                
+001EA8 40                           543          DC    1C' '                                                                        
+001EA9                              544 OAVGSTA  DS    CL10                                                                         
+001EB3 4040404040404040             545          DC    33C' '                  SPACING                                              
+                                    546 *                                                                                           
+001ED4 F0                           547 OAVTLNET DC    C'0'                    CARRIAGE CONTROL CHARACTER                           
+001ED5 4040404040404040             548          DC    12C' '                  SPACING                                              
+001EE1 E3D6E3C1D340D5C5             549          DC    C'TOTAL NET PAY:'                                                            
+001EEF 40                           550          DC    1C' '                                                                        
+001EF0                              551 OTLNET   DS    CL18                                                                         
+001F02 4040404040404040             552          DC    22C' '                  SPACING                                              
+001F18 C1E5C5D9C1C7C540             553          DC    C'AVERAGE NET PAY:'                                                          
+001F28 40                           554          DC    1C' '                                                                        
+001F29                              555 OAVGNET  DS    CL10                                                                         
+001F33 4040404040404040             556          DC    33C' '                  SPACING                                              
+                                    557 *                                                                                           
+                                    558 ***********************************************************************                     
+                                    559 *         PARMS THAT WILL BE CALLED FOR THE FED STATE AND NET         *                     
+                                    560 ***********************************************************************                     
+                                    561 *                                                                                           
+001F54 00001F99                     562 CNPPARMS DC    A(PEMPGPAY)             GROSS PAY                                            
+001F58 00001FAB                     563          DC    A(PEMPNPAY)             NET PAY                                              
+001F5C 00000000                     564          DC    A(0)                    PLACEHOLDER                                          
+001F60 00001F9F                     565          DC    A(PFEDWITH)             FEDARL WITHHOLD                                      
+001F64 00000000                     566          DC    A(0)                    PLACEHOLDER                                          
+
+                                                                                                               PAGE   11            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+001F68 00001FA5                     567          DC    A(PSTWITH)              STATE WITHHOLDING                                    
+                                    568 *                                                                                           
+                                    569 ***********************************************************************                     
+                                    570 *         PARMS THAT WILL BE CALLED FOR AVERAGES                      *                     
+                                    571 ***********************************************************************                     
+                                    572 *                                                                                           
+001F6C 00001F78                     573 CAPARMS  DC    A(PTOTAL)               PACK TOTAL                                           
+001F70 00000000                     574          DC    A(0)                    PACK COUNTER                                         
+001F74 00001F7F                     575          DC    A(PAVG)                 PACK AVG                                             
+                                    576 *                                                                                           
+001F78 0000000000000C               577 PTOTAL   DC    PL7'0'                                                                       
+001F7F 00000000000C                 578 PAVG     DC    PL6'0'                                                                       
+                                    579 *                                                                                           
+001F85 000C                         580 PPAGCTR  DC    PL2'0'                  PACK PAGE CTR (MAX 999)                              
+                                    581 *                                                                                           
+001F87 00                           582          DC    X'00'                   TWO FAKE DIGITS                                      
+                                    583 *                                                                                           
+001F88 000000000C                   584 PEMPID   DC    PL5'0'                  PACKED EMPLOYEE ID                                   
+001F8D 00000C                       585 PHRPAY   DC    PL3'0'                  PACKED EMPLOYEE HOURLY PAY RATE                      
+001F90 00000C                       586 PHOURS   DC    PL3'0'                  PACKED EMPLOYEE HOURS WORKED                         
+001F93 00000C                       587 PDEDUCT  DC    PL3'0'                  PACKED EMPLOYEE DEDUCTION                            
+001F96 00000C                       588 PBONUS   DC    PL3'0'                  PACKED EMPLOYEE BONUS                                
+001F99 00000000000C                 589 PEMPGPAY DC    PL6'0'                  PACKED CALCULATED GROSS PAY                          
+001F9F 00000000000C                 590 PFEDWITH DC    PL6'0'                  PACKED CALCULATED FEDERAL WITH                       
+001FA5 00000000000C                 591 PSTWITH  DC    PL6'0'                  PACKED CALCULATED STATE WITH                         
+001FAB 00000000000C                 592 PEMPNPAY DC    PL6'0'                  PACKED CALCULATED NET PAY                            
+                                    593 *                                                                                           
+                                    594 *                                                                                           
+001FB1 0000000000000C               595 PTGRPAY  DC    PL7'0'                  PACKED TOTAL GROSS PAY                               
+001FB8 0000000000000C               596 PTFWITH  DC    PL7'0'                  PACKED TOTAL FEDER WITHHOLDING                       
+001FBF 0000000000000C               597 PTSWITH  DC    PL7'0'                  PACKED TOTAL STATE WITHHOLDING                       
+001FC6 0000000000000C               598 PTNETPAY DC    PL7'0'                  PACKED TOTAL NET PAY                                 
+                                    599 *                                                                                           
+001FCD                              600          DS    CL2                                                                          
+001FCF F0                           601 DETAIL   DC    C'0'                    CARRIAGE CONTROL CHARA                               
+001FD0                              602 OEMPID   DS    CL10                    EMPLOYEE ID                                          
+001FDA 4040                         603          DC    2C' '                                                                        
+001FDC                              604 OEMPNME  DS    CL25                    EMPLOYEE NAME                                        
+001FF5 4040                         605          DC    2C' '                   SPACES                                               
+001FF7                              606 OPAYRATE DS    CL7                     HOUR PAYRATE                                         
+001FFE 4040                         607          DC    2C' '                   SPACES                                               
+002000                              608 OHOURS   DS    CL7                     HOURS                                                
+002007 404040404040                 609          DC    6C' '                   SPACES                                               
+00200D                              610 OGROSS   DS    CL15                    GROSSPAY                                             
+00201C 4040404040                   611          DC    5C' '                   SPACING                                              
+002021                              612 OFED     DS    CL15                    FED WITHHOLDING                                      
+002030 404040                       613          DC    3C' '                   SPACING                                              
+002033                              614 OSTATE   DS    CL15                    STATE WITHHOLDING                                    
+002042 404040                       615          DC    3C' '                   SPACING                                              
+002045                              616 ONET     DS    CL15                    NET PAY                                              
+002054 4040404040404040             617          DC    9C' '                   SPACING                                              
+                                    618 *                                                                                           
+002060                              619 REGSAVE3 DS    18F                     PROGRAM'S REG SAVE AREA                              
+                                    620 *                                                                                           
+                                    621 *                                                                                           
+                                    622 ***********************************************************************                     
+                                    623 *         EXTERNAL SUBPROGRAM: CALCNPAY                               *                     
+
+                                                                                                               PAGE   12            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                    624 ***********************************************************************                     
+                                    625 *                                                                                           
+0020A8                              626 CALCNPAY  CSECT                                                                             
+                                    627 *                                                                                           
+                                    628 *         STANDARD ENTRY LINKAGE ESTABLISH R12 AS BASED REG                                 
+                                    629 *                                                                                           
+0020A8 90EC D00C            0000C   630          STM   14,12,12(13)            SAVE REGS IN CALLER'S SAVE AREA                      
+0020AC 18CF                         631          LR    12,15                   COPY CSECT ADDR INTO R12                             
+0020A8                              632          USING CALCNPAY,12              ESTABLISH R12 AS BASE REG                           
+0020AE 41E0 C0A8            02150   633          LA    14,REGSAVE4         R14 POINTS TO THIS CSECT'S SAVE AREA                     
+0020B2 50E0 D008            00008   634          ST    14,8(,13)           STORE ADDR OF THIS CSECT'S SAVE AREA                     
+0020B6 50D0 E004            00004   635          ST    13,4(,14)               STORE ADDR OF CALLER'S SAVE AREA                     
+0020BA 18DE                         636          LR    13,14               POINTS R13 AT THIS CSECT'S SAVE AREA                     
+                                    637 *                                                                                           
+                                    638 *                                                                                           
+0020BC 9827 1000            00000   639          LM    2,7,0(1)                R2 -> PEMPGPAY(6)                                    
+                                    640 *                                      R3 -> PEMPNPAY(6)                                    
+                                    641 *                                      R4 -> PFWHPCT(4)                                     
+                                    642 *                                      R5 -> PFEDWITH(6)                                    
+                                    643 *                                      R6 -> PSWHPCT(4)                                     
+                                    644 *                                      R7 -> PSTWITH(6)                                     
+                                    645 *                                                                                           
+0020C0 F895 C09E 2000 02146 00000   646          ZAP   PCALC(10),0(6,2)        COPY GROSS PAY TO CALC                               
+0020C6 FC93 C09E 4000 02146 00000   647          MP    PCALC(10),0(4,4)        MULTIPLY PACKS TOGETHER                              
+0020CC F095 C09E 003B 02146 0003B   648          SRP   PCALC(10),64-5,5        DECREMENT 5 DECIMAL PLACES                           
+0020D2 F859 5000 C09E 00000 02146   649          ZAP   0(6,5),PCALC(10)         COPY CALC TO FED WITH                               
+                                    650 *                                                                                           
+0020D8 F895 C09E 2000 02146 00000   651          ZAP   PCALC(10),0(6,2)        COPY GROSS PAY TO CALC                               
+0020DE FC93 C09E 6000 02146 00000   652          MP    PCALC(10),0(4,6)        MULTIPLY PACKS TOGETHER                              
+0020E4 F095 C09E 003B 02146 0003B   653          SRP   PCALC(10),64-5,5        DECREMENT 5 DECIMAL PLACES                           
+0020EA F859 7000 C09E 00000 02146   654          ZAP   0(6,7),PCALC(10)         COPY CALC TO STATE WITH                             
+                                    655 *                                                                                           
+0020F0 F855 3000 2000 00000 00000   656          ZAP   0(6,3),0(6,2)           COPY GROSSPAY TO NET                                 
+0020F6 FB55 3000 5000 00000 00000   657          SP    0(6,3),0(6,5)           SUBTRACT FED                                         
+0020FC FB55 3000 7000 00000 00000   658          SP    0(6,3),0(6,7)           SUBTRACT STATE                                       
+                                    659 *                                                                                           
+                                    660 *   STANDARD EXIT LINKAGE WITH RC OF 0 RETUNED IN R15                                       
+                                    661 *                                                                                           
+002102 1BFF                         662          SR    15,15                   R15 = RETURN OF CODE 0                               
+002104 58D0 D004            00004   663          L     13,4(,13)         POINTS TO REG 13 TO CALLER'S SAVE AREA                     
+002108 58E0 D00C            0000C   664          L     14,12(,13)              RESTORE REG 14                                       
+00210C 980C D014            00014   665          LM    0,12,20(13)             RESTORE REG 0-12                                     
+                                    666 *                                                                                           
+002110 07FE                         667          BR    14                      RETURN TO CALLER                                     
+                                    668 *                                                                                           
+                                    669          LTORG                                                                              
+                                    670 *                                                                                           
+                                    671 * THE FOLLOWING TWO LINES PUTS A LABLE ON STORAGE ON A 32-BYTE BOUNDRY                      
+                                    672 * SO YOU CAN FIND IT EASILY IN A XDUMP                                                      
+                                    673 *                                                                                           
+002128                              674          ORG   CALCNPAY+((*-CALCNPAY+31)/32)*32                                             
+002128 5C40D7D9D6C7D9C1             675          DC    C'* PROGRAM STORAGE FOR PAYROLL3'                                            
+                                    676 *                                                                                           
+                                    677 *                                                                                           
+002146 0000000000000000             678 PCALC    DC    PL10'0'                 USED TO CALC WITHOLDING AND AVGS                     
+                                    679 *                                                                                           
+002150                              680 REGSAVE4 DS    18F                     PROGRAM'S REG SAVE AREA                              
+
+                                                                                                               PAGE   13            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                    681 *                                                                                           
+                                    682 *                                                                                           
+                                    683 *                                                                                           
+                                    684 ***********************************************************************                     
+                                    685 *         EXTERNAL SUBPROGRAM: CALCAVG                                *                     
+                                    686 ***********************************************************************                     
+                                    687 *                                                                                           
+002198                              688 CALCAVG  CSECT                                                                              
+                                    689 *                                                                                           
+                                    690 *         STANDARD ENTRY LINKAGE ESTABLISH R12 AS BASED REG                                 
+                                    691 *                                                                                           
+002198 90EC D00C            0000C   692          STM   14,12,12(13)            SAVE REGS IN CALLER'S SAVE AREA                      
+00219C 18CF                         693          LR    12,15                   COPY CSECT ADDR INTO R12                             
+002198                              694          USING CALCAVG,12              ESTABLISH R12 AS BASE REG                            
+00219E 41E0 C088            02220   695          LA    14,REGSAVE5         R14 POINTS TO THIS CSECT'S SAVE AREA                     
+0021A2 50E0 D008            00008   696          ST    14,8(,13)           STORE ADDR OF THIS CSECT'S SAVE AREA                     
+0021A6 50D0 E004            00004   697          ST    13,4(,14)               STORE ADDR OF CALLER'S SAVE AREA                     
+0021AA 18DE                         698          LR    13,14               POINTS R13 AT THIS CSECT'S SAVE AREA                     
+                                    699 *                                                                                           
+                                    700 *                                                                                           
+0021AC 9824 1000            00000   701          LM    2,4,0(1)                R2 -> PTOTAL(7)                                      
+                                    702 *                                      R3 -> PEMPCTR(3)                                     
+                                    703 *                                      R4 -> PAVG(6)                                        
+                                    704 *                                                                                           
+0021B0 F896 C07E 2000 02216 00000   705          ZAP   PCALC2(10),0(7,2)       COPY TO BIGGER FILED                                 
+0021B6 F090 C07E 0002 02216 00002   706          SRP   PCALC2(10),2,0          ADD 2 FAKE DECIMAL PLACES                            
+0021BC FD92 C07E 3000 02216 00000   707          DP    PCALC2(10),0(3,3)       DIVIDE DEP BY PREC                                   
+0021C2 F065 C07E 003E 02216 0003E   708          SRP   PCALC2(7),64-2,5       SHIFT AND ROUND THE QUOTITENT                         
+0021C8 F856 4000 C07E 00000 02216   709          ZAP   0(6,4),PCALC2(7)        MOVES THE TOTAL AVGERAGE IN                          
+                                    710 *                                                                                           
+                                    711 *   STANDARD EXIT LINKAGE WITH RC OF 0 RETUNED IN R15                                       
+                                    712 *                                                                                           
+0021CE 1BFF                         713          SR    15,15                   R15 = RETURN OF CODE 0                               
+0021D0 58D0 D004            00004   714          L     13,4(,13)         POINTS TO REG 13 TO CALLER'S SAVE AREA                     
+0021D4 58E0 D00C            0000C   715          L     14,12(,13)              RESTORE REG 14                                       
+0021D8 980C D014            00014   716          LM    0,12,20(13)             RESTORE REG 0-12                                     
+                                    717 *                                                                                           
+0021DC 07FE                         718          BR    14                      RETURN TO CALLER                                     
+                                    719 *                                                                                           
+                                    720          LTORG                                                                              
+                                    721 *                                                                                           
+                                    722 * THE FOLLOWING TWO LINES PUTS A LABLE ON STORAGE ON A 32-BYTE BOUNDRY                      
+                                    723 * SO YOU CAN FIND IT EASILY IN A XDUMP                                                      
+                                    724 *                                                                                           
+0021F8                              725          ORG   CALCAVG+((*-CALCAVG+31)/32)*32                                               
+0021F8 5C40D7D9D6C7D9C1             726          DC    C'* PROGRAM STORAGE FOR PAYROLL3'                                            
+                                    727 *                                                                                           
+                                    728 *                                                                                           
+002216 0000000000000000             729 PCALC2   DC    PL10'0'                 USED TO CALC WITHOLDING AND AVGS                     
+                                    730 *                                                                                           
+002220                              731 REGSAVE5 DS    18F                     PROGRAM'S REG SAVE AREA                              
+                                    732 *                                                                                           
+                                    733          END   PAYROLL3                                                                     
+
+***  NO   STATEMENTS FLAGGED -  NO   WARNINGS,  NO   ERRORS                                                                         
+
+*** DYNAMIC CORE AREA USED:  LOW:   40064 HIGH:    2504 LEAVING:  451000 FREE BYTES. AVERAGE:       57 BYTES/STMT ***               
+
+*** ASSEMBLY TIME =    0.001 SECS,   734000 STATEMENTS/SEC ***                                                                      
+
+*** PROGRAM EXECUTION BEGINNING - ANY OUTPUT BEFORE EXECUTION TIME MESSAGE IS PRODUCED BY USER PROGRAM ***                          
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    1
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+52-3452450  JOAN TOWER                  $15.25    80.50            $1,722.75             $236.88            $55.99         $1,429.88
+
+03-4563220  WOLFGANG AMADEUS MOZART     $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  RICHARD STRAUSS             $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  AMY BEACH                   $22.00    77.00            $2,579.16             $354.63            $83.82         $2,140.71
+
+76-5600230  ETHEL SMYTH                 $23.75    28.25              $710.64              $97.71            $23.10           $589.83
+
+23-8703220  PETER ILYICH TCHAIKOVSKY    $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+04-9662770  ANTON BRUCKNER              $23.20    78.67            $2,044.58             $281.13            $66.45         $1,697.00
+
+02-3452450  FLORENCE PRICE              $15.25    80.50            $1,802.75             $247.88            $58.59         $1,496.28
+
+13-4563220  CLAUDE DEBUSSY              $19.00    80.77            $1,546.85             $212.69            $50.27         $1,283.89
+
+34-0322330  JUDITH WEIR                 $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  LUDWIG VAN BEETHOVEN        $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+06-5600230  JOHANN SEBASTIAN BACH       $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+23-8703220  AARON COPLAND               $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+94-9662770  CHARLES IVES                $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-3452450  SHULAMIT RAN                $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  ARTHUR HONEGGER             $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  NADIA BOULANGER             $10.29    80.00            $1,046.97             $143.96            $34.03           $868.98
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    2
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+16-4651200  MAX REGER                   $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+76-5600230  FRANZ SCHMIDT               $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+03-8703220  WILLIAM SCHUMAN             $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+98-9962770  FELIX MENDELSSOHN           $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3772450  FRANZ SCHUBERT              $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+03-5663220  ROBERT SCHUMANN             $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+04-0322330  DMITRI SCHOSTAKOWITSCH     $330.29    80.00           $26,645.97           $3,663.82           $865.99        $22,116.16
+
+15-6451200  JOHANNES BRAHMS             $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+76-5600230  MODEST MUSSORGSKY           $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+23-3203220  JOSEPH HAYDN                $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+94-9663270  ANTON WEBERN                $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-5452450  CLAUDIO MONTEVERDI          $33.33    80.20            $3,148.19             $432.88           $102.32         $2,612.99
+
+03-4563220  JEAN SIBELIUS               $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-4572330  ARNOLD SCHOENBERG           $10.29    80.00            $1,025.97             $141.07            $33.34           $851.56
+
+16-5651200  MICHAEL TIPPETT             $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+70-0565230  RICHARD WAGNER              $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+23-8787940  FREDERIC CHOPIN             $22.95    79.50            $2,256.28             $310.24            $73.33         $1,872.71
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    3
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+94-9662770  MICHAEL HAYDN               $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-3452450  BENJAMIN BRITTEN            $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  ANTONIO VIVALDI             $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-3248670  JOHANN STRAUSS II          $810.29    80.00           $65,045.97           $8,943.82         $2,113.99        $53,988.16
+
+06-4651780  ANTONIN DVORAK              $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+09-9780230  ALBAN BERG                  $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+03-8703220  FRANZ LISZT                 $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+94-6786770  EDWARD ELGAR                $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3867850  DAVID DIAMOND               $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+14-3423220  FANNY MENDELSSOHN           $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+04-0376730  GIUSEPPE VERDI              $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  MAX BRUCH                   $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+06-5345450  HILDEGARD VON BINGEN       $723.75    28.25           $20,482.64           $2,816.36           $665.69        $17,000.59
+
+23-8453420  DIETRICH BUXTEHUDE          $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+34-4662770  RALPH VAUGHAN WILLIAMS      $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3478670  FRANZ ABT                   $15.25    77.53            $1,140.45             $156.81            $37.06           $946.58
+
+03-7876320  FRANCESCA CACCINI           $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    4
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+34-0322330  ENGELBERT HUMPERDINCK       $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  BORIS BLACHER               $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+76-5600230  PAUL HINDEMITH              $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+23-8703220  BARBARA STROZZI             $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+04-9662770  KURT WEILL                  $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3452450  CLARA SCHUMANN              $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  JOHANN ANTON ANDRE          $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  CHRISTOPH WILLIBALD GLUCK   $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  AUGUST BUNGERT              $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+06-5600230  REINER BREDEMEYER           $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+03-8703220  LOUISE FARENC               $22.95    80.50            $1,893.73             $260.39            $61.55         $1,571.79
+
+04-9662770  HANS PFITZNER               $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-3452450  GIOVANNI HENRICO ALBINONI   $15.25    80.50            $1,779.05             $244.62            $57.82         $1,476.61
+
+13-9679780  MICHAEL VON BIEL            $19.00    80.75            $1,543.15             $212.18            $50.15         $1,280.82
+
+36-7652330  JOHANN LUDWIG BACH          $10.29    80.00            $1,445.75             $198.79            $46.99         $1,199.97
+
+15-6567600  TERESA CARRENO              $22.00    80.56            $1,916.48             $263.52            $62.29         $1,590.67
+
+76-5600230  WOLDEMAR BARGIEL            $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    5
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+23-8703220  ANDRZEJ PANUFNIK            $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+94-9662770  EDVARD GRIEG                $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+08-7652450  WALTER BRAUNFELS            $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-9763220  ISABELLA LEONARDA           $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0356530  CAMILLE SAINT-SAENS         $10.29    80.00            $1,665.97             $229.07            $54.14         $1,382.76
+
+16-4876200  GEORGES BIZET               $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+79-6790230  HECTOR BERLIOZ              $23.75    28.25            $1,307.34             $179.76            $42.49         $1,085.09
+
+07-8603220  GABRIEL FAURE               $22.95    80.50            $2,489.91             $342.36            $80.92         $2,066.63
+
+94-4522450  MAURICE RAVEL               $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3452450  CHARLES GOUNOD              $15.25    80.50            $1,701.29             $233.93            $55.29         $1,412.07
+
+03-7863220  ROXANNA PANUFNIK            $19.00    80.74            $1,293.00             $177.79            $42.02         $1,073.19
+
+04-0322330  GIACOMO MEYERBEER           $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  ERIK SATIE                 $122.00    80.00           $10,645.16           $1,463.71           $345.97         $8,835.48
+
+76-4550230  KARLHEINZ STOCKHAUSEN       $23.75    28.25            $1,071.14             $147.28            $34.81           $889.05
+
+03-8703450  FRANCIS POULENC            $345.95    78.65           $26,590.92           $3,656.25           $864.20        $22,070.47
+
+94-9662770  JEAN-PHILIPPE RAMEAU        $20.20    75.67            $1,737.97             $238.97            $56.48         $1,442.52
+
+52-3452450  CECILE CHAMINADE            $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    6
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+13-4563220  CESAR FRANCK                $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  HANS ZIMMER                 $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  PIERRE BOULEZ               $27.52     4.00              $995.24             $136.85            $32.35           $826.04
+
+06-5607630  OLIVIER MESSIAEN            $23.02    75.25            $1,768.96             $243.23            $57.49         $1,468.24
+
+23-8703220  DARIUS MILHAUD              $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+04-9662770  REBECCA CLARKE              $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-3245450  PETER CORNELIUS             $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  HANS WERNER HENZE           $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+41-1552330  GEORG BOHM                  $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+01-1653100  GERMAINE TAILLEFERRE        $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+76-1450230  WILHELM FURTWANGLER         $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+23-8141220  HANNS EISLER                $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+04-9545340  GEORG FRIEDRICH HANDEL      $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+02-3342450  CARL PHILIPP EMANUEL BACH   $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  LILI BOULANGER              $19.00    22.75              $445.69              $61.28            $14.48           $369.93
+
+34-0322330  JOHANN PACHELBEL            $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+06-4651200  CARL ORFF                   $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    7
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+
+EMPLOYEE   EMPLOYEE                     HOURLY     HOURS            EMPLOYEE    EMPLOYEE FEDERAL    EMPLOYEE STATE          EMPLOYEE
+ID         NAME                            PAY    WORKED           GROSS PAY         WITHHOLDING       WITHHOLDING           NET PAY
+---------  -------------------------   -------   -------     ---------------    ----------------    --------------   ---------------
+
+06-5600230  FRANZ DANZI                 $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+03-1341420  JOCELYN POOK                $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+04-9662770  WILHELM BERGER              $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+01-4132450  JACQUES OFFENBACH           $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+13-4563220  PHAMIE GOW                  $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  WILHELM FRIEDEMANN BACH     $10.29    80.00            $1,045.97             $143.82            $33.99           $868.16
+
+16-4651200  HEINRICH SCHUTZ             $22.00    80.00            $2,645.16             $363.71            $85.97         $2,195.48
+
+06-5600230  GEORG PHILIPP TELEMANN      $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+03-8703220  HANS-JURGEN VON BOSE        $22.95    80.50            $1,826.23             $251.11            $59.35         $1,515.77
+
+94-9662770  ANNE DUDLEY                 $20.20    78.67            $1,798.57             $247.30            $58.45         $1,492.82
+
+52-3452450  PAUL DESSAU                 $15.25    80.50            $1,702.75             $234.13            $55.34         $1,413.28
+
+03-4563220  FRIEDRICH BAUMFELDER        $19.00    80.75            $1,547.69             $212.81            $50.30         $1,284.58
+
+34-0322330  JOHANN CHRISTIAN BACH       $10.29    40.00              $634.37              $87.23            $20.62           $526.52
+
+16-4651200  RACHEL PORTMAN              $22.00    52.00            $2,029.16             $279.01            $65.95         $1,684.20
+
+76-5600230  DEBBIE WISEMAN              $23.75    28.25              $707.64              $97.30            $23.00           $587.34
+
+                                                  STATE OF ILLINOIS NATIONAL BANK                                         PAGE:    8
+                                                SEMI-MONTHLY EMPLOYEE PAYROLL REPORT                                                
+                                                              TOTALS                                                                
+
+      NUMBER OF EMPLOYEES:             117                                                                                          
+
+          TOTAL GROSS PAY:        $330,791.71                    AVERAGE GROSS PAY:       $2,827.28                                 
+
+TOTAL FEDERAL WITHHOLDING:         $45,483.90          AVERAGE FEDERAL WITHHOLDING:         $388.75                                 
+
+  TOTAL STATE WITHHOLDING:         $10,750.66            AVERAGE STATE WITHHOLDING:          $91.89                                     
+
+            TOTAL NET PAY:        $274,557.15                      AVERAGE NET PAY:       $2,346.64                                
+
+*** EXECUTION TIME =    0.004 SECS.     12774 INSTRUCTIONS EXECUTED -  3193500 INSTRUCTIONS/SEC ***                                 
+
+*** AM004 - NORMAL USER TERMINATION BY RETURN ***                                                                                   
+!! END OF JES SPOOL FILE !!

@@ -1,0 +1,137 @@
+
+                   J E S 2  J O B  L O G  --  S Y S T E M  2 9 6 4  --  N O D E  S V S C J E S 2        
+
+ 
+23.15.37 JOB01351 ---- FRIDAY,    18 FEB 2022 ----
+23.15.37 JOB01351  IRR010I  USERID KC03D5D  IS ASSIGNED TO THIS JOB.
+23.15.37 JOB01351  ICH70001I KC03D5D  LAST ACCESS AT 22:37:35 ON FRIDAY, FEBRUARY 18, 2022
+23.15.37 JOB01351  $HASP373 KC03D5DA STARTED - INIT 1    - CLASS A        - SYS 2964
+23.15.37 JOB01351  -                                      -----TIMINGS (MINS.)------                          -----PAGING COUNTS----
+23.15.37 JOB01351  -STEPNAME PROCSTEP    RC   EXCP   CONN       TCB       SRB  CLOCK          SERV  WORKLOAD  PAGE  SWAP   VIO SWAPS
+23.15.37 JOB01351  -JSTEP01              00     23      2       .00       .00     .0             4  BATCH        0     0     0     0
+23.15.37 JOB01351  -KC03D5DA ENDED.  NAME-B. PHELPS            TOTAL TCB CPU TIME=      .00 TOTAL ELAPSED TIME=    .0
+23.15.37 JOB01351  $HASP395 KC03D5DA ENDED - RC=0000
+
+------ JES2 JOB STATISTICS ------
+
+
+  18 FEB 2022 JOB EXECUTION DATE
+
+
+           51 CARDS READ
+
+
+          107 SYSOUT PRINT RECORDS
+
+
+            0 SYSOUT PUNCH RECORDS
+
+
+           11 SYSOUT SPOOL KBYTES
+
+
+         0.00 MINUTES EXECUTION TIME
+!! END OF JES SPOOL FILE !!
+       1 //KC03D5DA JOB ,'B. PHELPS',MSGCLASS=H                                  JOB01351
+       2 //JSTEP01  EXEC PGM=ASSIST                                                      
+       3 //STEPLIB  DD DSN=KC00NIU.ASSIST.LOADLIB,DISP=SHR                               
+       4 //SYSPRINT DD SYSOUT=*                                                          
+       5 //SYSIN    DD *                                                                 
+       6 //                                                                              
+!! END OF JES SPOOL FILE !!
+ICH70001I KC03D5D  LAST ACCESS AT 22:37:35 ON FRIDAY, FEBRUARY 18, 2022
+IEFA111I KC03D5DA IS USING THE FOLLOWING JOB RELATED SETTINGS:
+         SWA=ABOVE,TIOT SIZE=32K,DSENQSHR=DISALLOW,GDGBIAS=JOB
+IEF236I ALLOC. FOR KC03D5DA JSTEP01
+IGD103I SMS ALLOCATED TO DDNAME STEPLIB
+IEF237I JES2 ALLOCATED TO SYSPRINT
+IEF237I JES2 ALLOCATED TO SYSIN
+IEF142I KC03D5DA JSTEP01 - STEP WAS EXECUTED - COND CODE 0000
+IGD104I KC00NIU.ASSIST.LOADLIB                       RETAINED,  DDNAME=STEPLIB 
+IEF285I   KC03D5D.KC03D5DA.JOB01351.D0000102.?         SYSOUT        
+IEF285I   KC03D5D.KC03D5DA.JOB01351.D0000101.?         SYSIN         
+IEF373I STEP/JSTEP01 /START 2022049.2315
+IEF032I STEP/JSTEP01 /STOP  2022049.2315 
+        CPU:     0 HR  00 MIN  00.00 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+        VIRT:   584K  SYS:   248K  EXT:        0K  SYS:    11252K
+        ATB- REAL:                  1056K  SLOTS:                     0K
+             VIRT- ALLOC:      13M SHRD:       0M
+IEF375I  JOB/KC03D5DA/START 2022049.2315
+IEF033I  JOB/KC03D5DA/STOP  2022049.2315 
+        CPU:     0 HR  00 MIN  00.00 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+!! END OF JES SPOOL FILE !!
+
+*** ASSIST 4.0/A2-05/15/82  470/V7A/0:OS/VS2  INS=SDFP7/X=BGHO, CHECK/TRC/=1180, OPTS=CDKMPR FROM PENN ST*NIU COMPSCI*LT            
+
+                                                                                                                                    
+
+                                                                                                               PAGE    1            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                      1 *****************************************************************                           
+                                      2 *                                                               *                           
+                                      3 *  CSCI 360-1 or PE1       ASSIGNMENT 3C           SPRING 2022  *                           
+                                      4 *                                                               *                           
+                                      5 *  DEVELOPER NAME: BERKLEY PHELPS                               *                           
+                                      6 *        DUE DATE: 02/18/2022                                   *                           
+                                      7 *                                                               *                           
+                                      8 *  Replace KC03nnn above with your KC-ID assigned to you by     *                           
+                                      9 *  your instructor.  DO NOT LEAVE OUT THE CAPITAL LETTER A AT   *                           
+                                     10 *  THE END OF YOUR KC-ID!  Also, put your name in all capital   *                           
+                                     11 *  letters in the first line where it says 'your name here'.    *                           
+                                     12 *  Change CSCI 360-1 or PE1 to reflect your own section.        *                           
+                                     13 *                                                               *                           
+                                     14 *  Note that this documentation box does not go past column 65! *                           
+                                     15 *                                                               *                           
+                                     16 *****************************************************************                           
+                                     17 *        COL. 10                                                                            
+                                     18 *        |     COL. 16                                                                      
+                                     19 *        |     |                                                                            
+                                     20 *        v     v                                                                            
+000000                               21 ASSIGN3C CSECT                                                                              
+000000                               22          USING ASSIGN3C,15     ESTABLISH ADDRESSABILITY ON REG 15                           
+                                     23 *                                                                                           
+                                     24 *                                                                                           
+000000 5830 0028            00028    25          L     3,40 LOADS WHAT WAS VAR1 INTO REGISTER 3                                     
+000004 5840 002C            0002C    26          L     4,44 LOADS WHAT WAS VAR2 INTO REGISTER 4                                     
+                                     27 *                                                                                           
+000008 1B34                          28          SR    3,4 SUBTRACTS WHAT WAS VAR1 FROM VAR2                                        
+00000A 1A43                          29          AR    4,3 ADD WHAT WAS VAR2 TO VAR1                                                
+                                     30 *                                                                                           
+00000C 5030 0030            00030    31          ST    3,48 STORES WHAT WAS VAR1 ANSWER INTO VAR3                                   
+000010 5040 0034            00034    32          ST    4,52 STORES WHAT WAS VAR2 ANSWER INTO VAR4                                   
+                                     33 *                                                                                           
+000014 E060 F034 0008 00034          34          XDUMP 52(,15),8   DUMP CONTENTS VAR3 AND VAR4                                      
+00001A 07FE                          35          BCR   B'1111',14  UNCONDITIONAL RETURN TO CALLER (OS)                              
+                                     36 *                                                                                           
+                                     37          LTORG             LITERAL ORGANIZATION                                             
+                                     38 *                                                                                           
+000020 0000015E                      39          DC    F'350' DECLARE FULLWORD VARIABLE INTO STORAGE WITH VAR1                      
+000024 0000008D                      40          DC    F'141' DECLARE FULLWORD VARIABLE INTO STORAGE WITH VAR2                      
+000028                               41          DS    F      DECLARE A FULLWORD NAMED THAT WAS VAR3                                
+00002C                               42          DS    F      CONSECUTIVE FULLWORD NAMED ANSWER                                     
+                                     43 *                                                                                           
+                                     44          END   ASSIGN3C                                                                     
+
+***  NO   STATEMENTS FLAGGED -  NO   WARNINGS,  NO   ERRORS                                                                         
+
+*** DYNAMIC CORE AREA USED:  LOW:    1264 HIGH:     348 LEAVING:  491956 FREE BYTES. AVERAGE:       35 BYTES/STMT ***               
+
+*** ASSEMBLY TIME =    0.000 SECS,    45000 STATEMENTS/SEC ***                                                                      
+
+*** PROGRAM EXECUTION BEGINNING - ANY OUTPUT BEFORE EXECUTION TIME MESSAGE IS PRODUCED BY USER PROGRAM ***                          
+
+BEGIN XSNAP - CALL     1 AT D000001A USER STORAGE                                                                                   
+
+                             CORE ADDRESSES SPECIFIED-     000034 TO 00003C                                                         
+
+000020   0000015E 0000008D F5F5F5F5 F5F5F5F5    00000000 F5F5F5F5 F5F5F5F5 F5F5F5F5   *........55555555....555555555555*            
+
+                                                                                                                                    
+
+*** EXECUTION TIME =    0.000 SECS.         8 INSTRUCTIONS EXECUTED -     8000 INSTRUCTIONS/SEC ***                                 
+
+*** FIRST CARD NOT READ: NO CARDS READ:FILE UNOPENED                                                                                
+
+*** AM004 - NORMAL USER TERMINATION BY RETURN ***                                                                                   
+!! END OF JES SPOOL FILE !!

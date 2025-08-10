@@ -1,0 +1,446 @@
+
+                   J E S 2  J O B  L O G  --  S Y S T E M  2 9 6 4  --  N O D E  S V S C J E S 2        
+
+ 
+20.55.25 JOB04518 ---- FRIDAY,    08 APR 2022 ----
+20.55.25 JOB04518  IRR010I  USERID KC03D5D  IS ASSIGNED TO THIS JOB.
+20.55.25 JOB04518  ICH70001I KC03D5D  LAST ACCESS AT 20:34:54 ON FRIDAY, APRIL 8, 2022
+20.55.25 JOB04518  $HASP373 KC03D5DA STARTED - INIT 1    - CLASS A        - SYS 2964
+20.55.25 JOB04518  -                                      -----TIMINGS (MINS.)------                          -----PAGING COUNTS----
+20.55.25 JOB04518  -STEPNAME PROCSTEP    RC   EXCP   CONN       TCB       SRB  CLOCK          SERV  WORKLOAD  PAGE  SWAP   VIO SWAPS
+20.55.25 JOB04518  -JSTEP01              00     44      4       .00       .00     .0             8  BATCH        0     0     0     0
+20.55.25 JOB04518  -KC03D5DA ENDED.  NAME-B. Phelps            TOTAL TCB CPU TIME=      .00 TOTAL ELAPSED TIME=    .0
+20.55.25 JOB04518  $HASP395 KC03D5DA ENDED - RC=0000
+
+------ JES2 JOB STATISTICS ------
+
+
+  08 APR 2022 JOB EXECUTION DATE
+
+
+          273 CARDS READ
+
+
+          377 SYSOUT PRINT RECORDS
+
+
+            0 SYSOUT PUNCH RECORDS
+
+
+           33 SYSOUT SPOOL KBYTES
+
+
+         0.00 MINUTES EXECUTION TIME
+!! END OF JES SPOOL FILE !!
+       1 //KC03D5DA JOB ,'B. Phelps',MSGCLASS=H                                  JOB04518
+       2 //JSTEP01  EXEC PGM=ASSIST                                                      
+       3 //STEPLIB  DD DSN=KC00NIU.ASSIST.LOADLIB,DISP=SHR                               
+       4 //SYSPRINT DD SYSOUT=*                                                          
+       5 //SYSIN    DD *                                                                 
+         //*                                                                             
+         //* THE FOLLOWING IS THE INPUT DATA SET                                         
+         //*                                                                             
+       6 //FT05F001 DD DSN=KC02322.CSCI360.DATASP22(DATA6),DISP=SHR                      
+         //*                                                                             
+         //* THE FOLLOWING IS THE OUTPUT DATA SET                                        
+         //*                                                                             
+       7 //FT06F001 DD SYSOUT=*                                                          
+         //*                                                                             
+       8 //                                                                              
+!! END OF JES SPOOL FILE !!
+ICH70001I KC03D5D  LAST ACCESS AT 20:34:54 ON FRIDAY, APRIL 8, 2022
+IEFA111I KC03D5DA IS USING THE FOLLOWING JOB RELATED SETTINGS:
+         SWA=ABOVE,TIOT SIZE=32K,DSENQSHR=DISALLOW,GDGBIAS=JOB
+IEF236I ALLOC. FOR KC03D5DA JSTEP01
+IGD103I SMS ALLOCATED TO DDNAME STEPLIB
+IEF237I JES2 ALLOCATED TO SYSPRINT
+IEF237I JES2 ALLOCATED TO SYSIN
+IGD103I SMS ALLOCATED TO DDNAME FT05F001
+IEF237I JES2 ALLOCATED TO FT06F001
+IEF142I KC03D5DA JSTEP01 - STEP WAS EXECUTED - COND CODE 0000
+IGD104I KC00NIU.ASSIST.LOADLIB                       RETAINED,  DDNAME=STEPLIB 
+IEF285I   KC03D5D.KC03D5DA.JOB04518.D0000102.?         SYSOUT        
+IEF285I   KC03D5D.KC03D5DA.JOB04518.D0000101.?         SYSIN         
+IGD104I KC02322.CSCI360.DATASP22                     RETAINED,  DDNAME=FT05F001
+IEF285I   KC03D5D.KC03D5DA.JOB04518.D0000103.?         SYSOUT        
+IEF373I STEP/JSTEP01 /START 2022098.2055
+IEF032I STEP/JSTEP01 /STOP  2022098.2055 
+        CPU:     0 HR  00 MIN  00.00 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+        VIRT:   584K  SYS:   252K  EXT:        0K  SYS:    11336K
+        ATB- REAL:                  1056K  SLOTS:                     0K
+             VIRT- ALLOC:      13M SHRD:       0M
+IEF375I  JOB/KC03D5DA/START 2022098.2055
+IEF033I  JOB/KC03D5DA/STOP  2022098.2055 
+        CPU:     0 HR  00 MIN  00.00 SEC    SRB:     0 HR  00 MIN  00.00 SEC    
+!! END OF JES SPOOL FILE !!
+
+*** ASSIST 4.0/A2-05/15/82  470/V7A/0:OS/VS2  INS=SDFP7/X=BGHO, CHECK/TRC/=1180, OPTS=CDKMPR FROM PENN ST*NIU COMPSCI*LT            
+
+                                                                                                                                    
+
+                                                                                                               PAGE    1            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+                                      1 *****************************************************************                           
+                                      2 *                                                               *                           
+                                      3 *  YOU FILL IN THE DOCUMENTATION BOX                            *                           
+                                      4 *  CSCI 360-1 or PE1       ASSIGNMENT 7            SPRING 2022  *                           
+                                      5 *                                                               *                           
+                                      6 *                     REPORT FINISHING                          *                           
+                                      7 *                     PAYROLL ASSIGNMENT                        *                           
+                                      8 *                                                               *                           
+                                      9 *  DEVELOPER NAME: BERKLEY PHELPS                               *                           
+                                     10 *        DUE DATE: 04/08/2022                                   *                           
+                                     11 *  Write an Assembler program to calculate payroll for a        *                           
+                                     12 *  business. Each employee has an hourly pay rate, a number of  *                           
+                                     13 *  hours worked in the pay period, a deduction amount for any   *                           
+                                     14 *  lunches eaten in the company cafeteria during the pay period,*                           
+                                     15 *  and, if earned, a bonus amount. Of course, each employee has *                           
+                                     16 *  a name and employee identification number. Add aditonal page *                           
+                                     17 *  and line counter to make the report professional looking.    *                           
+                                     18 *****************************************************************                           
+                                     19 *                                                                                           
+000000                               20 ASSIGN7  CSECT                                                                              
+000000                               21          USING ASSIGN7,15     ESTABLISH ADDRESSABILITY ON REG 15                            
+                                     22 *                                                                                           
+000000 4120 0010            00010    23          LA    2,16          GET FED WITHHOLDING PERCENT INTO R2                            
+000004 4130 0004            00004    24          LA    3,4           GET STATE WITHHOLDING PERCENT INTO R3                          
+                                     25 *                                                                                           
+000008 E000 F5A0 0050 005A0          26          XREAD RECORD,80      GET FIRST EMPLOYEE RECORD                                     
+                                     27 *                                                                                           
+00000E 1B88                          28          SR    8,8                                                                          
+000010 1B99                          29          SR    9,9                                                                          
+000012 1BAA                          30          SR    10,10                                                                        
+000014 1BBB                          31          SR    11,11                                                                        
+                                     32 *                                                                                           
+000016 5AA0 F140            00140    33          A     10,=F'0'      PAGE COUNTER                                                   
+00001A 5A90 F144            00144    34          A     9,=F'99'      LINE COUNTER                                                   
+                                     35 *                                                                                           
+00001E 4740 F10A            0010A    36 LOOP1     BC   B'0100',ENDLOOP1  BRANCH TO ENDLOOP1 IF EOF                                  
+                                     37 *                                                                                           
+                                     38 *                                                                                           
+                                     39 *  HERE IS WHERE THE BODY OF YOUR LOOP WILL BE CODED                                        
+                                     40 *                                                                                           
+                                     41 *                                                                                           
+000022 D204 F51E F5B9 0051E 005B9    42          MVC   OEMPID(5),RECORD+25 MOVE EMPLOYEE ID                                         
+000028 4180 8001            00001    43          LA    8,1(,8)   ADD 1 TO EMPLOYEE COUNTER                                          
+                                     44 *                                                                                           
+00002C D218 F501 F5A0 00501 005A0    45          MVC  OEMPNME(25),RECORD MOVE EMPLYEE TO DETAIL                                     
+                                     46 *                                                                                           
+000032 5340 F5BF            005BF    47          XDECI 4,RECORD+31    GET PAY RATE                                                  
+000036 5240 F527            00527    48          XDECO 4,OPAYRATE     DISPLAY PAY RATE                                              
+                                     49 *                                                                                           
+00003A 5350 1000            00000    50          XDECI 5,0(,1)        GET HOURS WORKED                                              
+00003E 5250 F537            00537    51          XDECO 5,OHOURS       DISPLAY HOURS                                                 
+                                     52 *                                                                                           
+
+                                                                                                               PAGE    2            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+000042 5360 1000            00000    53          XDECI 6,0(,1)        READING IN DEDUCTION                                          
+000046 5370 1000            00000    54          XDECI 7,0(,1)        READING IN THE BONUS                                          
+                                     55 *                                                                                           
+                                     56 *                                                                                           
+00004A 1C44                          57          MR    4,4            PAY RATE * HOURS                                              
+00004C 1B56                          58          SR    5,6            TOTAL GROSS PAY - DEDUCTION                                   
+00004E 1A57                          59          AR    5,7            TOTAL GROSS PAY + BONUS                                       
+                                     60 *                                                                                           
+000050 5250 F547            00547    61          XDECO 5,OGROSS       TOTAL GROSS PAY                                               
+000054 1865                          62          LR    6,5            LOADS CONTENTS OF 5 INTO 6                                    
+000056 5A50 F588            00588    63          A     5,TGROSS       ADD TOTAL GROSS INTO 3                                        
+00005A 5050 F588            00588    64          ST    5,TGROSS       STORE 5 IN TOTAL GROSS                                        
+00005E 1856                          65          LR    5,6            RETURNS CONTENTS OF 5 BACK                                    
+                                     66 *                                                                                           
+000060 1B44                          67          SR    4,4            CLEAR REGISTER                                                
+000062 1B66                          68          SR    6,6            CLEAR REGISTER                                                
+000064 1B77                          69          SR    7,7            CLEAR REGISTER                                                
+                                     70 *                                                                                           
+000066 1865                          71          LR    6,5            ALLOCATING TOTAL GROSS PAY                                    
+000068 1872                          72          LR    7,2            LOADING WITHHOLD IN REGISTER 7                                
+00006A 1C66                          73          MR    6,6            GROSS PAY * FED WITHHOLDING                                   
+00006C 5C60 F148            00148    74          M     6,=F'1'        EXTENDS TO 64 BIT                                             
+000070 5D60 F14C            0014C    75          D     6,=F'100'      GROSS FED WITHHOLDING / 100                                   
+                                     76 *                                                                                           
+000074 1867                          77          LR    6,7            LOADS CONTENTS OF 7 INTO 6                                    
+000076 5A70 F58C            0058C    78          A     7,TFEDWIT      ADD TOTAL GROSS INTO 5                                        
+00007A 5070 F58C            0058C    79          ST    7,TFEDWIT      STORES 7 IN TOTAL GROSS                                       
+00007E 1876                          80          LR    7,6            RETURNS COTENTS OF 7 BACK                                     
+                                     81 *                                                                                           
+000080 1847                          82          LR    4,7            ALLOCATING TOTAL GROSS PAY                                    
+000082 1B66                          83          SR    6,6            CLEAR REGISTER                                                
+000084 1B77                          84          SR    7,7            CLEAR REGISTER                                                
+                                     85 *                                                                                           
+000086 1865                          86          LR    6,5            LOADING GROSS PAY                                             
+000088 1873                          87          LR    7,3            LOADING WITHDRAW                                              
+00008A 1C66                          88          MR    6,6            GROSS PAY * WITHDRAW                                          
+00008C 5C60 F148            00148    89          M     6,=F'1'        MAKING 64 BIT                                                 
+000090 5D60 F14C            0014C    90          D     6,=F'100'      GROSS WITHDRAW / 100                                          
+                                     91 *                                                                                           
+000094 1867                          92          LR    6,7            LOADS CONTENTS OF 7 INTO 6                                    
+000096 5A70 F590            00590    93          A     7,TSTWIT       ADD TOTAL GROSS INTO 7                                        
+00009A 5070 F590            00590    94          ST    7,TSTWIT       STORES TOTAL GROSS INTO 7                                     
+00009E 1876                          95          LR    7,6            RETURNS CONTENT OF 7                                          
+                                     96 *                                                                                           
+0000A0 5270 F568            00568    97          XDECO 7,OSTWH        DECUTION IN REG 6                                             
+0000A4 5240 F568            00568    98          XDECO 4,OSTWH        DECUTION IN REG 4                                             
+0000A8 1B54                          99          SR    5,4            TOTAL GROSS - FED WITH                                        
+0000AA 1B57                         100          SR    5,7            TOTAL GROS - STATE WITH                                       
+0000AC 5250 F579            00579   101          XDECO 5,ONETPAY      NET PAY AMOUNT                                                
+                                    102 *                                                                                           
+0000B0 5270 F568            00568   103          XDECO 7,OSTWH        DEUCTION IN REG 6                                             
+0000B4 5240 F557            00557   104          XDECO 4,OFEDWH       DECUTION IN REG 4                                             
+0000B8 1B54                         105          SR    5,4            TOTAL GROSS - FED WITH                                        
+0000BA 1B57                         106          SR    5,7            TOTAL GROSS - STATE WITH                                      
+0000BC 5250 F579            00579   107          XDECO 5,ONETPAY      NET PAY AMOUNT                                                
+                                    108 *                                                                                           
+0000C0 5990 F150            00150   109          C     9,=F'16'       COMPARE CONTENTS OF REG 9 TO 16                               
+
+                                                                                                               PAGE    3            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+0000C4 4740 F0F6            000F6   110          BL    NOHDRS         SEARCH FOR THE COMPARE                                        
+                                    111 *                                                                                           
+0000C8 41A0 A001            00001   112          LA    10,1(,10)      ADD ONE PAGE TO COUNTER                                       
+                                    113 *                                                                                           
+0000CC 52A0 F594            00594   114          XDECO 10,PGCNTR      BRINGING THE COUNTER INTO PGCNTR                              
+0000D0 D203 F2E7 F59C 002E7 0059C   115          MVC   HOLDCNTR(4),PGCNTR+8    MOVE LAST FOUR INTO HOLDCNTR                         
+                                    116 *                                                                                           
+0000D6 E020 F266 0085 00266         117          XPRNT HEADER1,133     PRINT HEADER                                                 
+0000DC E020 F2EB 0085 002EB         118          XPRNT NOLINE,133                                                                   
+0000E2 E020 F371 0085 00371         119          XPRNT COLHDR,133     PRINT COL HEADER ONE                                          
+0000E8 E020 F3F6 0085 003F6         120          XPRNT COLHDR2,133    PRINT COL HEADER TWO                                          
+0000EE E020 F47B 0085 0047B         121          XPRNT HYPHENS,133    PRINT HYPHENS                                                 
+                                    122 *                                                                                           
+0000F4 1B99                         123          SR    9,9            CLEAR LINE COUNTER                                            
+                                    124 *                                                                                           
+0000F6 E020 F500 0085 00500         125 NOHDRS   XPRNT DETAIL,133    IF COMPARE DOES NOT MATCH BRANCH DOWN                          
+0000FC 4190 9001            00001   126          LA    9,1(,9)        INCREMENT REG 9 BY 1                                          
+                                    127 *                                                                                           
+000100 E000 F5A0 0050 005A0         128          XREAD RECORD,80      READ NEXT EMPLOYEE RECORD                                     
+                                    129 *                                                                                           
+000106 47F0 F01E            0001E   130          B    LOOP1  BRANCH TO TOP OF LOOP1 TO CHECK EOF                                    
+                                    131 *                                                                                           
+00010A                              132 ENDLOOP1 DS    0H                                                                           
+                                    133 *                                                                                           
+00010A E020 F1DD 0085 001DD         134          XPRNT HYPHENS2,133                                                                 
+                                    135 *                                                                                           
+000110 5280 F16A            0016A   136          XDECO 8,OEMPCTR      PRINT REG 8                                                   
+000114 5840 F588            00588   137          L     4,TGROSS       STORE TOTAL GROSS                                             
+000118 5240 F19B            0019B   138          XDECO 4,OEMPCT1      PRINT REG 4                                                   
+00011C 5850 F58C            0058C   139          L     5,TFEDWIT      STORE FED WITHHOLDING                                         
+000120 5250 F1AB            001AB   140          XDECO 5,OEMPCT2      PRINT REG 5                                                   
+000124 5860 F590            00590   141          L     6,TSTWIT       STORE STATE WITHHOLDING                                       
+000128 5260 F1BC            001BC   142          XDECO 6,OEMPCT3      PRINT REG 11                                                  
+00012C 1B45                         143          SR    4,5            REG 9 - REG 10                                                
+00012E 1B46                         144          SR    4,6            REG 9 - REG 11                                                
+000130 5240 F1CD            001CD   145          XDECO 4,OEMPCT4      PRINT THE NET KEY                                             
+000134 E020 F154 0085 00154         146          XPRNT TOTALS1,133                                                                  
+00013A 07FE                         147          BR   14     UNCONDITIONAL RETURN TO CALLER                                         
+                                    148 *                                                                                           
+                                    149          LTORG                LITERAL ORGANIZATION                                          
+000140 00000000                     150                =F'0'                                                                        
+000144 00000063                     151                =F'99'                                                                       
+000148 00000001                     152                =F'1'                                                                        
+00014C 00000064                     153                =F'100'                                                                      
+000150 00000010                     154                =F'16'                                                                       
+                                    155 *                                                                                           
+000154 F0                           156 TOTALS1  DC    C'0'           CARRAGE                                                       
+000155 D5E4D4C2C5D940D6             157          DC    C'NUMBER OF EMPLOYEES: '                                                     
+00016A                              158 OEMPCTR  DS    CL12                                                                         
+000176 4040404040404040             159          DC    C'                          TOTALS:    '  SPACES                             
+00019B                              160 OEMPCT1  DS    CL12                                                                         
+0001A7 40404040                     161          DC    4C' '          SPACES                                                        
+0001AB                              162 OEMPCT2  DS    CL12                                                                         
+0001B7 4040404040                   163          DC    5C' '          SPACES                                                        
+0001BC                              164 OEMPCT3  DS    CL12                                                                         
+0001C8 4040404040                   165          DC    5C' '          SPACES                                                        
+0001CD                              166 OEMPCT4  DS    CL12                                                                         
+
+                                                                                                               PAGE    4            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+0001D9 40404040                     167          DC    4C' '          SPACES                                                        
+                                    168 *                                                                                           
+0001DD F0                           169 HYPHENS2 DC    C'0'                                                                         
+0001DE 4040404040404040             170          DC    66C' ' SPACES                                                                
+000220 4040404060606060             171          DC    C'    ------------'                                                          
+000230 4040404060606060             172          DC    C'    ------------'                                                          
+000240 4040404040606060             173          DC    C'     ------------'                                                         
+000251 4040404040606060             174          DC    C'     ------------'                                                         
+000262 40404040                     175          DC    4C' '                                                                        
+                                    176 *                                                                                           
+                                    177 *                                                                                           
+000266 F0                           178 HEADER1  DC    C'0'                                                                         
+000267 4040404040404040             179          DC    56C' '                                                                       
+00029F E2C5D4C960D4D6D5             180          DC    C'SEMI-MONTHLY PAYROLL REPORT'                                               
+0002BA 4040404040404040             181          DC    40C' '                                                                       
+0002E2 D7C1C7C57A                   182          DC    C'PAGE:'                                                                     
+0002E7                              183 HOLDCNTR DS    CL4                                                                          
+                                    184 *                                                                                           
+0002EB F0                           185 NOLINE   DC    C'0'                                                                         
+0002EC 4040404040404040             186          DC    CL133' '                                                                     
+                                    187 *                                                                                           
+000371 F0                           188 COLHDR   DC    C'0'                                                                         
+000372 4040404040404040             189          DC    87C' '                                                                       
+0003C9 40404040                     190          DC    4C' '                                                                        
+0003CD C6C5C4C5D9C1D3               191          DC    C'FEDERAL'                                                                   
+0003D4 4040404040404040             192          DC    12C' '                                                                       
+0003E0 E2E3C1E3C5                   193          DC    C'STATE'                                                                     
+0003E5 4040404040404040             194          DC    10C' '                                                                       
+0003EF 40C4C9D9C5C3E3               195          DC    C' DIRECT'                                                                   
+                                    196 *                                                                                           
+0003F6 F0                           197 COLHDR2  DC    C'0'                                                                         
+0003F7 C5D4D7D3D6E8C5C5             198          DC    C'EMPLOYEE NAME            '                                                 
+000410 40404040                     199          DC    4C' '                                                                        
+000414 C9C4404040                   200          DC    C'ID   '                                                                     
+000419 40404040                     201          DC    4C' '                                                                        
+00041D 4040C8D6E4D9D3E8             202          DC    C'  HOURLY PAY'                                                              
+000429 40404040                     203          DC    4C' '                                                                        
+00042D C8D6E4D9E240E6D6             204          DC    C'HOURS WORKED'                                                              
+000439 40404040                     205          DC    4C' '                                                                        
+00043D 404040C7D9D6E2E2             206          DC    C'   GROSS PAY'                                                              
+000449 40404040                     207          DC    4C' '                                                                        
+00044D 40E6C9E3C8C8D6D3             208          DC    C' WITHHOLDING'                                                              
+000459 4040404040                   209          DC    5C' '                                                                        
+00045E 40E6C9E3C8C8D6D3             210          DC    C' WITHHOLDING'                                                              
+00046A 4040404040                   211          DC    5C' '                                                                        
+00046F 40C4C5D7D6E2C9E3             212          DC    C' DEPOSIT ATM'                                                              
+                                    213 *                                                                                           
+00047B F0                           214 HYPHENS  DC    C'0'                                                                         
+00047C 6060606060606060             215          DC    C'-------------------------'                                                 
+000495 40404040                     216          DC    4C' '                                                                        
+000499 6060606060                   217          DC    C'-----'                                                                     
+00049E 40404040                     218          DC    4C' '                                                                        
+0004A2 6060606060606060             219          DC    C'------------'                                                              
+0004AE 40404040                     220          DC    4C' '                                                                        
+0004B2 6060606060606060             221          DC    C'------------'                                                              
+0004BE 40404040                     222          DC    4C' '                                                                        
+0004C2 6060606060606060             223          DC    C'------------'                                                              
+
+                                                                                                               PAGE    5            
+
+  LOC  OBJECT CODE    ADDR1 ADDR2  STMT   SOURCE STATEMENT                                                                          
+0004CE 40404040                     224          DC    4C' '                                                                        
+0004D2 6060606060606060             225          DC    C'------------'                                                              
+0004DE 4040404040                   226          DC    5C' '                                                                        
+0004E3 6060606060606060             227          DC    C'------------'                                                              
+0004EF 4040404040                   228          DC    5C' '                                                                        
+0004F4 6060606060606060             229          DC    C'------------'                                                              
+                                    230 * THE FOLLOWING 16 LINES ARE THE DEFINITION FOR THE OUTPUT DETAIL                           
+                                    231 *   LINE FOR EACH EMPLOYEE FOR THE REPORT YOU ARE CREATING.  IT                             
+                                    232 *   IS EXACTLY 133 BYTES LONG.  EACH OUTPUT FIELD IS SEPARATED                              
+                                    233 *   BY 4 OR 5 BYTES OF EBCDIC SPACES, i.e., X'40'.                                          
+                                    234 *                                                                                           
+000500 F0                           235 DETAIL   DC    C'0'   CARRIAGE CONTROL CHARACTER                                            
+000501                              236 OEMPNME  DS    CL25   OUTPUT FIELD FOR EMPLOYEE NAME                                        
+00051A 40404040                     237          DC    4C' '  SPACES                                                                
+00051E                              238 OEMPID   DS    CL5    OUTPUT FIELD FOR EMPLOYEE ID                                          
+000523 40404040                     239          DC    4C' '  SPACES                                                                
+000527                              240 OPAYRATE DS    CL12   OUTPUT FIELD FOR XDECO OF EMPLOYEE PAY RATE                           
+000533 40404040                     241          DC    4C' '  SPACES                                                                
+000537                              242 OHOURS   DS    CL12   OUTPUT FIELD FOR XDECO OF EMPLOYEE HOURS WORKED                       
+000543 40404040                     243          DC    4C' '  SPACES                                                                
+000547                              244 OGROSS   DS    CL12   OUTPUT FIELD FOR XDECO OF EMPLOYEE GROSS PAY AMT                      
+000553 40404040                     245          DC    4C' '  SPACES                                                                
+000557                              246 OFEDWH   DS    CL12   OUTPUT FIELD FOR XDECO OF FEDERAL WITHHOLDING AMT                     
+000563 4040404040                   247          DC    5C' '  SPACES                                                                
+000568                              248 OSTWH    DS    CL12   OUTPUT FIELD FOR XDECO OF STATE WITHHOLDING AMT                       
+000574 4040404040                   249          DC    5C' '  SPACES                                                                
+000579                              250 ONETPAY  DS    CL12   OUTPUT FIELD FOR XDECO OF EMPLOYEE NET PAY AMT                        
+                                    251 *                                                                                           
+                                    252 *  THE FOLLOWING IS THE BUFFER FOR THE INPUT RECORD                                         
+                                    253 *                                                                                           
+                                    254 *           ALL TOTALS DECLARED IN FULLWORD                                                 
+000588 00000000                     255 TGROSS   DC    F'0'   NOT DECLARED TOTAL GROSS PAY                                          
+00058C 00000000                     256 TFEDWIT  DC    F'0'   NOT DECLARED TOTAL FEDERAL WITHHOLDING                                
+000590 00000000                     257 TSTWIT   DC    F'0'   NOT DECALRED TOTAL STATE WITHHOLDONG                                  
+000594                              258 PGCNTR   DS    CL12                                                                         
+                                    259 *                                                                                           
+0005A0                              260 RECORD   DS    CL80   BUFFER FOR EMPLOYEE RECORD READ FROM INPUT FILE                       
+                                    261 *                                                                                           
+                                    262          END   ASSIGN7                                                                      
+
+***  NO   STATEMENTS FLAGGED -  NO   WARNINGS,  NO   ERRORS                                                                         
+
+*** DYNAMIC CORE AREA USED:  LOW:   12092 HIGH:    1052 LEAVING:  480424 FREE BYTES. AVERAGE:       49 BYTES/STMT ***               
+
+*** ASSEMBLY TIME =    0.000 SECS,   263000 STATEMENTS/SEC ***                                                                      
+
+*** PROGRAM EXECUTION BEGINNING - ANY OUTPUT BEFORE EXECUTION TIME MESSAGE IS PRODUCED BY USER PROGRAM ***                          
+
+                                                        SEMI-MONTHLY PAYROLL REPORT                                        PAGE:   1
+
+                                                                                                                                    
+
+                                                                                           FEDERAL            STATE           DIRECT
+
+EMPLOYEE NAME                ID         HOURLY PAY    HOURS WORKED       GROSS PAY     WITHHOLDING      WITHHOLDING      DEPOSIT ATM
+
+-------------------------    -----    ------------    ------------    ------------    ------------     ------------     ------------
+
+WOLFGANG AMADEUS MOZART      12345              15              80            1675             268               67             1005
+
+RICHARD STRAUSS              23456              19              80            1530             244               61              920
+
+AMY BEACH                    22132              10              80             969             155               38              583
+
+DAME ETHEL SMYTHE            65465              22              80            2645             423              105             1589
+
+PETER ILYICH TCHAIKOVSKY     44560              23              28             680             108               27              410
+
+ANTON BRUCKNER               99870              22              80            1739             278               69             1045
+
+LUDWIG VAN BEETHOVEN         13345              15              80            1675             268               67             1005
+
+JOHANNES BRAHMS              24456              19              80            1530             244               61              920
+
+BELA BARTOK                  22532              10              80             969             155               38              583
+
+MAX REGER                    11465              22              80            2645             423              105             1589
+
+SAMUEL BARBER                13360              23              28             680             108               27              410
+
+GIUSEPPE VERDI               99873              22              80            1739             278               69             1045
+
+JOHANN SEBASTIAN BACH        12342              15              80            1675             268               67             1005
+
+JOSEPH HAYDN                 23452              19              80            1530             244               61              920
+
+GEORG FRIEDRICH HANDEL       22131              10              80             969             155               38              583
+
+EDWARD ELGAR                 65411              22              80            2645             423              105             1589
+
+                                                        SEMI-MONTHLY PAYROLL REPORT                                        PAGE:   2
+
+                                                                                                                                    
+
+                                                                                           FEDERAL            STATE           DIRECT
+
+EMPLOYEE NAME                ID         HOURLY PAY    HOURS WORKED       GROSS PAY     WITHHOLDING      WITHHOLDING      DEPOSIT ATM
+
+-------------------------    -----    ------------    ------------    ------------    ------------     ------------     ------------
+
+NIKOLAI RIMSKY-KORSAKOV      44378              23              28             680             108               27              410
+
+CLAUDE DEBUSSY               99855              22              80            1739             278               69             1045
+
+ANTONIN DVORAK               13346              15              80            1675             268               67             1005
+
+THOMAS TALLIS                24457              19              80            1530             244               61              920
+
+RALPH VAUGHAN WILLIAMS       22538              10              80             969             155               38              583
+
+RICHARD WAGNER               11477              22              80            2645             423              105             1589
+
+FREDERIC CHOPIN              17777              23              28             680             108               27              410
+
+JOAN TOWER                   99211              22              80            1739             278               69             1045
+
+                                                                      ------------    ------------     ------------     ------------
+
+NUMBER OF EMPLOYEES:           24                          TOTALS:           36952            5904             1468            29580
+
+*** EXECUTION TIME =    0.001 SECS.      1433 INSTRUCTIONS EXECUTED -  1433000 INSTRUCTIONS/SEC ***                                 
+
+*** AM004 - NORMAL USER TERMINATION BY RETURN ***                                                                                   
+!! END OF JES SPOOL FILE !!
